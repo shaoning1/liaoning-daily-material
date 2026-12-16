@@ -96,7 +96,11 @@ def main() -> None:
     if card_path.exists() and not args.force:
         print(f"SKIP: {card_path} 已存在（用 --force 覆盖）")
         if not args.dry_run:
-            changed = maybe_generate_reviews(day, force=args.force)
+            try:
+                changed = maybe_generate_reviews(day, force=args.force)
+            except Exception as error:  # noqa: BLE001
+                print(f"[reviews] 生成失败，保留每日卡不动：{error}", file=sys.stderr)
+                changed = False
             if changed:
                 from build_manifest import write_manifest  # noqa: E402
 
@@ -132,7 +136,10 @@ def main() -> None:
     write_daily_card(day, content)
     update_library(day, payload, source_map)
     save_state(day, payload, source_map)
-    maybe_generate_reviews(day, force=args.force)
+    try:
+        maybe_generate_reviews(day, force=args.force)
+    except Exception as error:  # noqa: BLE001
+        print(f"[reviews] 生成失败，先发布每日卡：{error}", file=sys.stderr)
 
     from build_manifest import write_manifest  # noqa: E402
 
