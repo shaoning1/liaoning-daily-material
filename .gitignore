@@ -1,0 +1,14 @@
+# 本机专用工具，不上传到公开仓库
+00_每日整理流程.md
+00_本地备用说明.md
+启动手机版.cmd
+工具/
+mobile/serve_mobile.py
+mobile/lan.json
+mobile/preview-home.png
+cloud/preview/
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
