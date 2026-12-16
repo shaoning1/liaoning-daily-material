@@ -25,6 +25,7 @@ from daily import (  # noqa: E402
 from fetch_epaper import fetch_articles  # noqa: E402
 from llm import call_deepseek, parse_json_content  # noqa: E402
 from prompts import build_daily_messages  # noqa: E402
+from reviews import maybe_generate_reviews  # noqa: E402
 
 START_DATE = date(2026, 12, 16)
 REFERENCE_PATH = ROOT / "01_每日背诵卡" / "2026-12" / "2026-12-16.md"
@@ -94,6 +95,12 @@ def main() -> None:
 
     if card_path.exists() and not args.force:
         print(f"SKIP: {card_path} 已存在（用 --force 覆盖）")
+        if not args.dry_run:
+            changed = maybe_generate_reviews(day, force=args.force)
+            if changed:
+                from build_manifest import write_manifest  # noqa: E402
+
+                write_manifest()
         return
     if day_number < 1:
         raise SystemExit("日期早于素材库起始日 2026-12-16")
@@ -125,6 +132,7 @@ def main() -> None:
     write_daily_card(day, content)
     update_library(day, payload, source_map)
     save_state(day, payload, source_map)
+    maybe_generate_reviews(day, force=args.force)
 
     from build_manifest import write_manifest  # noqa: E402
 
