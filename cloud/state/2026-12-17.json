@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-17",
+  "payload": {
+    "main_line": "省第十四次党代会进入选举与讨论关键日，营商环境、产业转型、海洋经济、民生实事、生态价值转化同步发力，辽宁全面振兴进入“闯关答题”的攻坚期。",
+    "memory_hook": "党代会定班子 → 营商环境立生命线 → 产业转型闯关答题 → 海洋内河拓通道 → 民生生态双托底",
+    "tags": [
+      "辽宁振兴",
+      "省第十四次党代会",
+      "营商环境",
+      "现代化产业体系",
+      "海洋经济",
+      "基层治理与民生",
+      "生态文明",
+      "文体旅商"
+    ],
+    "topics": [
+      {
+        "title": "党代会选举：新班子进入产生程序",
+        "keywords": [
+          "省第十四次党代会",
+          "主席团会议",
+          "选举办法",
+          "候选人预备人选"
+        ],
+        "what": "12月16日，省第十四次党代会主席团先后举行第二次、第三次会议，通过大会选举办法、监票人名单，通过十四届省委委员、省纪委委员候选人预选名单和全省党费收缴、使用和管理情况的报告。",
+        "why": "这是党代会最核心的组织程序，直接关系未来五年辽宁领导班子的产生，是政治党建类必背的硬信息。",
+        "angles": [
+          "党代会是全省政治生活中的大事，选举程序体现党内民主与集中统一",
+          "新班子产生后，关键在抓落实、见实效",
+          "党费收缴使用管理情况向大会报告，体现党内事务公开透明"
+        ],
+        "linking": "关联金句“把心思用在扎扎实实抓发展上，创造更多实实在在的发展业绩”。",
+        "use_cases": "政治党建类申论、面试“如何理解党代会的重要意义”、组织程序类常识题",
+        "domain": "politics",
+        "special": [
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "营商环境：振兴发展的生命线",
+        "keywords": [
+          "生命线",
+          "五个环境",
+          "八个坚决整治",
+          "履约践诺"
+        ],
+        "what": "省党代会报告提出“坚持把优化营商环境作为振兴发展的生命线”，锚定政策、市场、政务、法治、人文“五个环境”，统筹抓好“八个坚决整治”，常态化解决政策兑现、账款清偿、履约践诺、司法执行等问题。",
+        "why": "营商环境是辽宁振兴最现实、最紧迫的战略任务，也是申论和面试高频考点，报告原话可直接引用。",
+        "angles": [
+          "抓营商环境就是抓发展，再怎么重视、再怎么抓都不为过",
+          "短期靠政策、中期靠项目、长期靠环境",
+          "法治是最好的营商环境，是营商环境的“最硬内核”"
+        ],
+        "linking": "关联金句“营商环境只有更好，没有最好”；关联案例“盘锦兴隆台区‘金钥匙’助企服务团队”。",
+        "use_cases": "营商环境、干部作风、民营经济、招商引资类申论与面试",
+        "domain": "economy",
+        "special": [
+          "营商环境",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S16",
+          "S6"
+        ]
+      },
+      {
+        "title": "产业转型：闯关答题，答好现代化产业体系",
+        "keywords": [
+          "闯关答题",
+          "智改数转",
+          "人工智能+",
+          "新质生产力"
+        ],
+        "what": "省党代会报告提出“推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题”；辽宁日报评论提出以“智改数转”为抓手，推动装备制造向高精尖、成套化突破，石化“减油增化”，冶金从“卖原料”走向“卖材料”。",
+        "why": "这是辽宁振兴的核心命题，涉及传统产业升级、新兴产业培育、未来产业布局，是经济类大作文的主干素材。",
+        "angles": [
+          "发挥实体经济“压舱石”作用，让传统产业“老树发新芽”",
+          "把科技创新作为“发动机”，推动创新链、产业链、资金链、人才链深度融合",
+          "新兴产业、未来产业要与既有产业基础结合，避免“另起炉灶”和同质化竞争"
+        ],
+        "linking": "关联金句“推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题”；关联案例“恒力重工绿色船舶与高技术船型研发”。",
+        "use_cases": "产业升级、新质生产力、科技创新、辽宁制造类申论与面试",
+        "domain": "economy",
+        "special": [
+          "现代化产业体系",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S25",
+          "S6",
+          "S23"
+        ]
+      },
+      {
+        "title": "海洋经济：向海图强，做好海洋文章",
+        "keywords": [
+          "海洋经济",
+          "内河复航",
+          "区域中心城市",
+          "北粮南运"
+        ],
+        "what": "12月16日，辽宁内河航道复航两项研究报告通过专家验收，全省内河航道总里程约1350公里，沿航道布局9个港口、26个港区；同日，全球最大级别甲醇双燃料集装箱船“中远海运自豪”轮在大连旅顺命名。",
+        "why": "海洋经济是辽宁独特区位优势所在，内河复航补上东北海陆大通道水运末梢，绿色船舶体现产业高端化，是辽宁特色鲜明的经济素材。",
+        "angles": [
+          "向海图强、陆海联动，把区位优势转化为发展优势",
+          "内河复航推动北粮南运、北醇南运由单通道运输转为河海联运，降低物流成本",
+          "绿色船舶与高技术船型抢占低碳零碳新赛道"
+        ],
+        "linking": "关联金句“立足独特区位，做好海洋文章”；关联案例“恒力重工绿色船舶与高技术船型研发”。",
+        "use_cases": "海洋经济、交通物流、区域协调、绿色转型类申论与面试",
+        "domain": "economy",
+        "special": [
+          "全面振兴",
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S10",
+          "S13",
+          "S7",
+          "S23"
+        ]
+      },
+      {
+        "title": "民生实事：村内道路修到群众心坎上",
+        "keywords": [
+          "民生实事",
+          "村内道路",
+          "财政资金",
+          "月调度"
+        ],
+        "what": "截至11月底，全省累计维修改造村内道路2268公里，超计划完成全年目标任务；全年统筹中央成品油税费改革转移支付、中央农村综合改革转移支付等资金3.73亿元。",
+        "why": "这是省政府民生实事的硬数据，体现财政资金绩效管理和“马上办、钉钉子”精神，适合民生类、基层治理类题目。",
+        "angles": [
+          "民生实事要超计划完成，把群众出行难解决在家门口",
+          "财政资金要讲绩效，实行项目月调度、动态调整，收回滞后地区资金",
+          "多部门现场调研督导，紧盯关键时间节点"
+        ],
+        "linking": "关联金句“以马上办和钉钉子精神解决群众反映强烈、基层期盼迫切的民生问题”。",
+        "use_cases": "民生保障、乡村振兴、财政绩效、基层治理类申论与面试",
+        "domain": "society",
+        "special": [
+          "基层治理与民生",
+          "乡村振兴"
+        ],
+        "source_ids": [
+          "S15",
+          "S6"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "坚持把优化营商环境作为振兴发展的生命线，以最大决心、最大力度建设市场化、法治化、国际化一流营商环境。",
+        "usage": "营商环境、干部作风、民营经济",
+        "how": "开头亮观点或结尾升华，直接引用报告原话。",
+        "source": "省党代会报告（据辽宁日报《持续用力打造一流营商环境》）",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题。",
+        "usage": "产业升级、现代化产业体系、新质生产力",
+        "how": "做标题、分论点或开头，点明“闯关答题”的责任感。",
+        "source": "省党代会报告（据辽宁日报《闯关答题靠什么？》）",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "text": "营商环境只有更好，没有最好。",
+        "usage": "营商环境、作风建设、长期主义",
+        "how": "面试收束或大作文结尾，表久久为功。",
+        "source": "辽宁日报《持续用力打造一流营商环境》",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "一个地区的发展，短期靠政策，中期靠项目，长期靠环境。",
+        "usage": "营商环境、招商引资、区域竞争",
+        "how": "分析营商环境重要性时作分论点句。",
+        "source": "辽宁日报《持续用力打造一流营商环境》",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "以马上办和钉钉子精神解决群众反映强烈、基层期盼迫切的民生问题。",
+        "usage": "民生保障、基层治理、干部作风",
+        "how": "民生类题目开头或结尾，强调抓落实。",
+        "source": "省党代会报道（据辽宁日报《锚定高质量发展 锐意进取攻坚克难》）",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "text": "把心思用在扎扎实实抓发展上，创造更多实实在在的发展业绩。",
+        "usage": "干部作风、正确政绩观、实干担当",
+        "how": "党建类、干部作风类题目升华句。",
+        "source": "省党代会报道（据辽宁日报《锚定高质量发展 锐意进取攻坚克难》）",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "text": "真实与真诚，永远是内容最硬的通货。",
+        "usage": "文化传播、文旅融合、网络内容创作",
+        "how": "文化类、文旅类题目结尾，强调内容为本。",
+        "source": "辽宁日报《“魔幻大东北”里，真诚是硬通货》",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "text": "把资源拿出来，体现着为民；把服务做到位，靠的是精细，如此才能赢得民心。",
+        "usage": "基层治理、民生服务、城市精细化治理",
+        "how": "城市治理类题目分论点或结尾，强调精细落实。",
+        "source": "辽宁日报《开门是态度，细里见真功》",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "盘锦兴隆台区“金钥匙”助企服务团队",
+        "one_line": "组建82支助企服务团队下沉一线，累计化解417个发展难题。",
+        "details": "盘锦市兴隆台区组建82支“金钥匙”助企服务团队，下沉一线、直面问题，已累计化解417个发展难题；公开选聘30名营商环境监督员，常态化开展“我陪群众走流程”活动，推动一批事项实现“立等可取”“一次不用跑”“免证办”。",
+        "lesson": "营商环境建设要站在企业角度想问题、办事情，把服务做到企业急需处；用团队化、常态化机制把“问题清单”变成“解决清单”。",
+        "usage": "营商环境、干部作风、基层治理、民营经济",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "title": "恒力重工绿色船舶与高技术船型研发",
+        "one_line": "布局低碳零碳新赛道，形成LNG、甲醇、氨燃料多路线双燃料动力技术体系。",
+        "details": "恒力重工扎根长兴岛，坚持智能化、绿色化、融合化方向，形成LNG、甲醇、氨燃料多路线双燃料动力技术体系，研发建造大功率双燃料主机，填补国内同功率机型空白；重点推进超大型液氨运输船VLAC、双燃料VLCC、24000TEU超大型集装箱船等高附加值船型研发建造，其中VLAC实现批量接单；坚持自主配套，打通主机、发电机、燃料舱、核心结构件产业链，实现“船机一体”自主可控。",
+        "lesson": "传统船舶产业通过绿色化、高端化、自主配套同样能形成新质生产力；链主企业要带动本地配套企业成长，拉长产业链条。",
+        "usage": "产业升级、海洋经济、绿色转型、科技创新",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "title": "沈阳秋实农科“植物工厂”",
+        "one_line": "2300平方米植物工厂，一个人管控19种叶菜，冬闲变冬忙。",
+        "details": "沈阳秋实农业科技发展有限公司的“植物工厂”种植面积达2300平方米，可种植19种叶菜，只需一个人就能管控；用计算机对温度、湿度、光照、二氧化碳浓度等进行自动控制，通过电脑操控营养液系统，实时反馈监测数据、调整营养液配比；使用全覆膜和暖风机，将温度控制在18℃至22℃，蔬菜在恒温恒湿环境中连续生产；无须使用农药，源头可溯、质量可控；初冬利用种植茬口期将本地蔬菜销往关内，实现“北菜南运”、错峰增收。",
+        "lesson": "设施农业可以打破东北冬季种植的温度壁垒，让“靠天吃饭”升级为四季常青的智慧产业；科技赋能农业要落到具体场景和具体品种上。",
+        "usage": "乡村振兴、农业现代化、科技创新、民生保供",
+        "source_ids": [
+          "S32"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "省第十四次党代会主席团会议",
+        "content": "12月16日，省第十四次党代会主席团举行第二次、第三次会议，许昆林同志主持；通过大会选举办法、监票人名单，通过十四届省委委员、省纪委委员候选人预选名单和全省党费收缴、使用和管理情况的报告。",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "辽宁内河航道复航",
+        "content": "12月16日，省交通运输厅在沈阳组织召开专家验收会，《辽宁省内河航道复航先期工程研究》《辽宁省内河航道与港口布局规划》两项研究成果通过验收；全省内河航道总里程约1350公里，沿航道布局9个港口、26个港区；复航工程预计2027年上半年完成规划审查批复。",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "title": "辽宁外贸进出口创历史同期新高",
+        "content": "今年前11个月，全省外贸进出口总值达7548亿元，同比增长10.3%；其中出口4285亿元，增长14.7%；民营企业进出口3738亿元，占全省进出口总值的49.5%，稳居第一大外贸经营主体。",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "title": "全国高校思想政治工作会议",
+        "content": "12月16日在北京召开，会上传达了习近平重要指示；习近平强调实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，努力培养合格的社会主义建设者和接班人。",
+        "source_ids": [
+          "S38"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "省党代会报告提出“坚持把优化营商环境作为振兴发展的生命线”。请结合辽宁实际，谈谈你对这句话的理解。",
+      "framework": [
+        "破题：营商环境是生产力、竞争力，对辽宁是振兴发展的生命线",
+        "分析：为什么是生命线——短期靠政策、中期靠项目、长期靠环境；企业满意度是标尺",
+        "做法：抓好政策、市场、政务、法治、人文“五个环境”，常态化解决政策兑现、账款清偿、履约践诺、司法执行等问题",
+        "落实：站在企业角度想问题、办事情，把服务做到企业急需处，用制度固化管用办法",
+        "升华：营商环境只有更好，没有最好，以久久为功赢得市场信心"
+      ],
+      "opening": "各位考官，看到这句话，我首先想到三个词：生命线、竞争力、长期主义。对辽宁来说，优化营商环境不是阶段性任务，而是关乎振兴全局的战略性命题。",
+      "material": "金句“营商环境只有更好，没有最好”“一个地区的发展，短期靠政策，中期靠项目，长期靠环境”；案例“盘锦兴隆台区‘金钥匙’助企服务团队”82支团队、化解417个发展难题。"
+    },
+    "selected": [
+      {
+        "title": "盛京古城：让文化遗产走进城市烟火",
+        "content": "沈阳故宫宫墙外，宫后里城址北墙、西北角楼遗址、城墙遗址公园三处遗存全部临街开放、免费参观、无须预约；盛京龙城商厦内“豫亲王府”遗迹与现代商业场景相融，把古老遗址转化为开放式城市客厅。",
+        "source_ids": [
+          "S52"
+        ]
+      },
+      {
+        "title": "“一宫三陵”：世界遗产要长在城市肌理里",
+        "content": "2004年7月1日，沈阳故宫作为“明清皇宫”扩展项目，清永陵、清福陵、清昭陵作为“明清皇家陵寝”扩展项目，共同列入《世界遗产名录》；专家提出遗产保护要守住真实性前提和保护刚性底线，避免“一锁了之”或过度开发。",
+        "source_ids": [
+          "S53"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "习近平出席美国总统特朗普举行的晚宴",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347822.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "习近平会见巴西总统卢拉",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347821.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "省第十四次党代会主席团举行第二次会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347823.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "省第十四次党代会主席团举行第三次会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347824.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "弘扬光荣传统 深化双拥共建 巩固发展新时代军政军民团结",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347825.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "锚定高质量发展 锐意进取攻坚克难 以实干实绩为辽宁全面振兴贡献更大力量",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347826.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "立足独特区位 做好海洋文章 持续提升区域中心城市能级与核心竞争力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347827.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S8",
+      "title": "因地制宜 突出特色 放大优势 奋力走出高质量发展可持续振兴之路",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347828.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S9",
+      "title": "坚决扛起辽宁肩负的时代使命",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347829.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S10",
+      "title": "辽宁内河复航两项研究报告通过验收",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347830.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S11",
+      "title": "全省外贸进出口总值创历史同期新高",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347831.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S12",
+      "title": "院士把脉内河航道复航水利保障",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347832.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S13",
+      "title": "全球最大级别甲醇双燃料集装箱船在大连命名",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347833.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S14",
+      "title": "我省赴海口推介“暖冰热雪”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347834.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S15",
+      "title": "前11个月累计维修改造村内道路2268公里",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347837.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S16",
+      "title": "持续用力打造一流营商环境",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347839.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S17",
+      "title": "做强产业支撑 守牢民生底线",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347840.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S18",
+      "title": "强化技术攻坚 推动转型发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347841.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S19",
+      "title": "把生态优势转化为产业优势",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347842.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S20",
+      "title": "立足岗位 履职尽责",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347843.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S21",
+      "title": "谱写“英雄城市”兴边富民新篇章",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347844.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S22",
+      "title": "把社区打造成群众认可的幸福家园",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347845.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S23",
+      "title": "为海洋装备产业升级赋能助力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347846.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S24",
+      "title": "聚力提升区域中心城市能级",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347847.html",
+      "page": "03",
+      "page_name": "党代会特别报道"
+    },
+    {
+      "id": "S25",
+      "title": "闯关答题靠什么？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347849.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S26",
+      "title": "“魔幻大东北”里，真诚是硬通货",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347848.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S27",
+      "title": "一碗焖面里的善意接力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347851.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S28",
+      "title": "中餐出海赢在“双向重构”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347852.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S29",
+      "title": "开门是态度，细里见真功",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347853.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S30",
+      "title": "读懂的，是信心！",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347854.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S31",
+      "title": "沈阳发起“冬季攻势”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347856.html",
+      "page": "05",
+      "page_name": "地方新闻·沈阳"
+    },
+    {
+      "id": "S32",
+      "title": "蔬菜住进“植物工厂”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347857.html",
+      "page": "05",
+      "page_name": "地方新闻·沈阳"
+    },
+    {
+      "id": "S33",
+      "title": "气膜体育馆“拔地而起”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347858.html",
+      "page": "05",
+      "page_name": "地方新闻·沈阳"
+    },
+    {
+      "id": "S34",
+      "title": "停车场“藏”在绿地下",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347859.html",
+      "page": "05",
+      "page_name": "地方新闻·沈阳"
+    },
+    {
+      "id": "S35",
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347860.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S36",
+      "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347861.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S37",
+      "title": "加强全球能源合作 共创清洁美丽世界",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347862.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S38",
+      "title": "实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347863.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S39",
+      "title": "让创新造福全人类",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347864.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S40",
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347866.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S41",
+      "title": "统筹好近中远期发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347865.html",
+      "page": "06",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S42",
+      "title": "运筹帷幄谋大势 自信从容显担当",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347869.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S43",
+      "title": "会宁5.8级地震灾区中小学校有序恢复教学",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347870.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S44",
+      "title": "2030年基层医疗卫生服务网络将进一步健全",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347871.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S45",
+      "title": "前11个月职工医保费收入同比增长6.9%",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347872.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S46",
+      "title": "我国将提升极端天气监测预警能力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347873.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S47",
+      "title": "国台办：欢迎更多台湾文艺工作者积极参与中华文艺事业",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347874.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S48",
+      "title": "遗失声明",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347868.html",
+      "page": "07",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S49",
+      "title": "必须进一步完善党和国家监督体系",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347876.html",
+      "page": "08",
+      "page_name": "理论·实践"
+    },
+    {
+      "id": "S50",
+      "title": "把加强党性修养作为共产党人的终身课题",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347877.html",
+      "page": "08",
+      "page_name": "理论·实践"
+    },
+    {
+      "id": "S51",
+      "title": "以高水平应用型大学建设赋能辽宁高质量发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347878.html",
+      "page": "08",
+      "page_name": "理论·实践"
+    },
+    {
+      "id": "S52",
+      "title": "从考古遗存走向“城市客厅”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347879.html",
+      "page": "09",
+      "page_name": "文化长廊"
+    },
+    {
+      "id": "S53",
+      "title": "世界遗产要长在城市的肌理里",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347880.html",
+      "page": "09",
+      "page_name": "文化长廊"
+    },
+    {
+      "id": "S54",
+      "title": "产业向新 服务向优 生活向好",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347881.html",
+      "page": "10",
+      "page_name": "地方新闻·朝阳"
+    },
+    {
+      "id": "S55",
+      "title": "展望新一年",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347882.html",
+      "page": "10",
+      "page_name": "地方新闻·朝阳"
+    },
+    {
+      "id": "S56",
+      "title": "万千双手温暖了这座海湾城市",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347883.html",
+      "page": "11",
+      "page_name": "地方新闻·葫芦岛"
+    },
+    {
+      "id": "S57",
+      "title": "黑土地上的百年平民史诗",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347884.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S58",
+      "title": "在书卷中寻觅一脉食光",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347885.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S59",
+      "title": "宋时的蜜煎与咸酸",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347886.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S60",
+      "title": "《一口万年：美食里的中华文明》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347887.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S61",
+      "title": "千宫之宫揽尽盛唐风云",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347888.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S62",
+      "title": "‌《说文解字话美食》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347889.html",
+      "page": "12",
+      "page_name": "阅读"
+    },
+    {
+      "id": "S63",
+      "title": "《宴飨万年：文物中的中华饮食文化史》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/17/content_347890.html",
+      "page": "12",
+      "page_name": "阅读"
+    }
+  ]
+}
