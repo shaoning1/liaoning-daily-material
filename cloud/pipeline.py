@@ -5,7 +5,8 @@ from __future__ import annotations
 
 import argparse
 import sys
-from datetime import date, datetime
+import re
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -47,6 +48,15 @@ def load_reference() -> str:
     return ""
 
 
+def latest_daily_date() -> date | None:
+    dates: list[date] = []
+    for path in (ROOT / "01_每日背诵卡").glob("*/*.md"):
+        match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.md", path.name)
+        if match:
+            dates.append(date.fromisoformat(match.group(1)))
+    return max(dates) if dates else None
+
+
 def generate_payload(day: date, day_number: int, articles: list[dict]) -> tuple[dict, dict[str, dict]]:
     source_map = source_map_from_articles(articles)
     messages = build_daily_messages(
@@ -84,12 +94,27 @@ def generate_payload(day: date, day_number: int, articles: list[dict]) -> tuple[
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--date", help="YYYY-MM-DD，默认北京时间今天")
+    parser.add_argument(
+        "--date",
+        help="YYYY-MM-DD；不给时自动从最新一张卡往后找下一张（用于补跑/定时任务）",
+    )
     parser.add_argument("--force", action="store_true", help="覆盖当天已有卡")
     parser.add_argument("--dry-run", action="store_true", help="只生成预览，不写入素材库")
     args = parser.parse_args()
 
-    day = date.fromisoformat(args.date) if args.date else date_from_environment()
+    explicit_date = bool(args.date)
+    if explicit_date:
+        day = date.fromisoformat(args.date)
+    else:
+        latest = latest_daily_date()
+        today = date_from_environment()
+        day = START_DATE if latest is None else latest + timedelta(days=1)
+        if day > today:
+            print(
+                f"SKIP: 最新卡片是 {latest}，下一张应为 {day}，超过今天 {today}，先不生成"
+            )
+            return
+
     day_number = (day - START_DATE).days + 1
     card_path = daily_card_path(day)
 
@@ -110,7 +135,13 @@ def main() -> None:
         raise SystemExit("日期早于素材库起始日 2026-12-16")
 
     print(f"DATE: {day.isoformat()} DAY: {day_number}")
-    articles = fetch_articles(day)
+    try:
+        articles = fetch_articles(day)
+    except Exception as error:  # noqa: BLE001
+        if not explicit_date and "404" in str(error):
+            print(f"SKIP: {day} 的辽宁日报数字报尚未发布：{error}")
+            return
+        raise
     print(f"ARTICLES: {len(articles)}", file=sys.stderr)
     if not articles:
         raise SystemExit("没有抓到文章")
