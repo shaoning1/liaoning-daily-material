@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-22",
+  "payload": {
+    "main_line": "省党代会精神落地开局：经济止降筑底回升，民生实事可感可及，产业创新与安全底线同步夯实。",
+    "memory_hook": "党代会部署 → 经济回升 → 民生提质 → 产业向新 → 安全托底",
+    "tags": [
+      "辽宁振兴",
+      "省第十四次党代会",
+      "营商环境",
+      "现代化产业体系",
+      "民生保障",
+      "安全发展"
+    ],
+    "topics": [
+      {
+        "title": "经济回升：止降筑底，向新向优",
+        "keywords": [
+          "止降筑底回升",
+          "争政策争项目争资金",
+          "现代化产业体系"
+        ],
+        "what": "12月21日，省政府党组会议和常务会议分析1至11月全省经济运行情况，指出经济运行止降、筑底、回升态势更加明显，部署“争政策、争项目、争资金”行动和“十五五”规划重大工程。",
+        "why": "经济形势判断和重点任务是申论经济类、面试综合分析的高频考点，体现辽宁振兴的阶段性成效与下步发力点。",
+        "angles": [
+          "以实绩实效迎接党的二十一大胜利召开",
+          "当好执行者、行动派、实干家",
+          "以转化为主线、场景为牵引、“人工智能+”为动力推动科技创新和产业创新深度融合"
+        ],
+        "linking": "金句“要坚定当好执行者、行动派、实干家”；案例“沈北低空经济集群”",
+        "use_cases": "经济类大作文、面试“如何看待辽宁经济形势”",
+        "domain": "economy",
+        "special": [
+          "全面振兴",
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "民生提质：在高质量发展中共享高品质生活",
+        "keywords": [
+          "人民至上",
+          "一老一小",
+          "15分钟养老服务圈"
+        ],
+        "what": "省第十四次党代会提出“稳步提高人民生活品质，扎实推进共同富裕”，省民政厅、省卫健委、省残联等部门明确养老服务网络、育儿补贴、残疾人托养照护等具体举措。",
+        "why": "民生是申论和面试的常考主题，省党代会部署与部门落实形成“目标—举措”闭环，便于迁移到就业、养老、医疗等场景。",
+        "angles": [
+          "把群众满不满意、受不受益作为工作的检验标准",
+          "坚持尽力而为、量力而行，加强普惠性、基础性、兜底性民生建设",
+          "以党员干部的辛苦指数，换来人民群众的幸福指数"
+        ],
+        "linking": "金句“悠悠万事，民生为大”；案例“丹东福春六社区15分钟服务圈”",
+        "use_cases": "民生类大作文、面试“如何落实省党代会民生部署”",
+        "domain": "society",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S7",
+          "S11"
+        ]
+      },
+      {
+        "title": "产业向新：低空经济拿下“全国首个”",
+        "keywords": [
+          "低空经济",
+          "国家级中小企业特色产业集群",
+          "链式孵化"
+        ],
+        "what": "工业和信息化部公布2026年度（第五批）中小企业特色产业集群名单，沈阳市沈北新区低空经济装备制造产业集群入选，成为国内首个低空经济领域的国家级中小企业特色产业集群。",
+        "why": "体现辽宁老工业基地培育新质生产力、发展新兴产业的突破，是产业转型、科技创新类题目的鲜活案例。",
+        "angles": [
+          "答案不在规模，而在链条质量、产业生态和成长势头",
+          "走大中小企业融通、链条卡位衔接、协同创新的路子",
+          "把特色优势真正转化为产业竞争力"
+        ],
+        "linking": "金句“把特色优势真正转化为产业竞争力”；案例“沈北低空经济集群”",
+        "use_cases": "产业升级、新质生产力、科技创新类大作文和面试",
+        "domain": "economy",
+        "special": [
+          "现代化产业体系",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "title": "营商环境：从“15分钟”看诚意之变",
+        "keywords": [
+          "营商环境",
+          "领导干部联系企业",
+          "法治化营商环境"
+        ],
+        "what": "12月21日，辽宁日报“辽望观天下”报道政企洽谈会“企业不动、市长轮换”细节，引发网友热议；省政府常务会议同日强调持续用力大抓营商环境建设，深入落实领导干部联系企业制度。",
+        "why": "营商环境是辽宁振兴的生命线，也是申论和面试高频考点，小切口折射理念之变，适合谈服务型政府。",
+        "angles": [
+          "排的是诚意，变的是理念",
+          "少些表面功夫，多些服务意识",
+          "让主动靠前成为常态而非一阵风"
+        ],
+        "linking": "金句“营造尊企重企亲企的良好氛围”；案例“锦州优化营商环境条例”",
+        "use_cases": "营商环境、干部作风、民营经济类题目",
+        "domain": "politics",
+        "special": [
+          "营商环境"
+        ],
+        "source_ids": [
+          "S3",
+          "S23"
+        ]
+      },
+      {
+        "title": "安全底线：渔船“木改钢”与老旧装置改造",
+        "keywords": [
+          "木改钢",
+          "化工老旧装置改造",
+          "矿山全面排查整治"
+        ],
+        "what": "省政府常务会议部署持续推进渔船“木改钢”、化工老旧装置改造、矿山全面排查整治三项行动；大连绿峰化学通过设备更新使密封件寿命从1至3个月延长到18个月以上。",
+        "why": "统筹发展和安全是辽宁振兴的内在要求，具体行动和改造数据可作为安全发展、基层治理的论据。",
+        "angles": [
+          "以“时时放心不下”的责任感守住安全发展底线",
+          "老旧装置更新改造让老树发新芽",
+          "安全投入也是发展投入"
+        ],
+        "linking": "金句“守住安全发展底线”；案例“大连化工老旧装置改造”",
+        "use_cases": "安全发展、基层治理、产业转型类题目",
+        "domain": "society",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S3",
+          "S7",
+          "S40"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "悠悠万事，民生为大。",
+        "usage": "民生保障、人民至上",
+        "how": "开头亮观点或结尾升华，接“在高质量发展中共享高品质生活”。",
+        "source": "辽宁日报评论员文章《让人民群众的日子一天更比一天好》",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "为民造福是最大政绩。",
+        "usage": "政绩观、干部作风、民生",
+        "how": "用于谈正确政绩观，接“少些锦上添花，多些雪中送炭”。",
+        "source": "辽宁日报评论员文章《让人民群众的日子一天更比一天好》",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "要坚定当好执行者、行动派、实干家。",
+        "usage": "抓落实、干部担当、省党代会精神落实",
+        "how": "用于结尾表决心，接“细化任务清单，明确抓手举措”。",
+        "source": "省政府党组会议和常务会议报道",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "答案不在规模，而在链条质量、产业生态和成长势头。",
+        "usage": "产业升级、新质生产力、集群发展",
+        "how": "用于分析产业竞争力，接“把特色优势转化为产业竞争力”。",
+        "source": "辽宁日报《体量不大，何以成为“全国首个”？》",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "把特色优势真正转化为产业竞争力。",
+        "usage": "产业转型、区域发展、老工业基地振兴",
+        "how": "用于产业类结尾，强调转化而非规模。",
+        "source": "辽宁日报《体量不大，何以成为“全国首个”？》",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "以党员干部的辛苦指数，换来人民群众的幸福指数。",
+        "usage": "干部作风、民生、基层治理",
+        "how": "面试收束或大作文结尾，体现宗旨意识。",
+        "source": "辽宁日报评论员文章《让人民群众的日子一天更比一天好》",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "营造尊企重企亲企的良好氛围。",
+        "usage": "营商环境、民营经济、服务型政府",
+        "how": "用于营商环境对策段，接“深入落实领导干部联系企业制度”。",
+        "source": "省政府党组会议和常务会议报道",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "守住安全发展底线。",
+        "usage": "统筹发展和安全、安全生产、基层治理",
+        "how": "用于安全类结尾或分论点，接具体行动。",
+        "source": "省政府党组会议和常务会议报道",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "沈北低空经济集群：小体量拿下“全国首个”",
+        "one_line": "沈阳市沈北新区低空经济装备制造产业集群入选2026年度国家级中小企业特色产业集群，成为国内首个低空经济领域国家级集群。",
+        "details": "集群成立于2010年，拥有中小企业123户，2025年集群产值61.22亿元，近三年主导产业产值年均增长16.72%；拥有5家国家级专精特新“小巨人”、17家省级专精特新、45家国家级高新技术企业，万人有效发明专利拥有量197个；背靠产业规模超1200亿元的沈阳航空产业集群。",
+        "lesson": "产业竞争力不在规模大小，而在链条质量、产业生态和成长势头；老工业基地可以通过大中小企业融通、协同创新驰骋新赛道。",
+        "usage": "产业升级、新质生产力、科技创新、辽宁振兴",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "title": "丹东福春六社区：15分钟服务圈托起“一老一小”",
+        "one_line": "丹东市振兴区福春六社区践行“阵地15分钟可到、服务15分钟可到”治理模式，把养老服务送到老人家门口。",
+        "details": "社区4600多名常住人口中近1900名是老年人；网格员常态化入户走访、建立民情台账，上门帮助独居、空巢老人用智能手机完成养老认证，对接慈善力量慰问困难家庭。",
+        "lesson": "基层治理的精度决定民生温度；把服务半径压缩到15分钟，就是把民生暖意送到家门口。",
+        "usage": "基层治理、养老服务、民生保障、社区治理",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "title": "大连化工老旧装置改造：让老树发新芽",
+        "one_line": "大连市统筹推进化工老旧装置更新改造，绿峰化学18台离心泵改造后密封件寿命从1至3个月延长到18个月以上。",
+        "details": "全市完成1082家企业全覆盖摸排，锁定280家具备评估条件的化工企业，形成“一企一策”处置台账；给予17个重点项目政策倾斜；梳理75家规模以上石化装备制造企业开展产需对接，专家上门80多次。绿峰化学密封耗材和检修工时节省75%，故障停机时长降低68%，设备综合运行效率提升22%。",
+        "lesson": "传统产业不是包袱，精准改造可以同时收获安全、绿色和效益；政府要当好“撮合者”和“服务员”。",
+        "usage": "产业转型、安全生产、绿色发展、营商环境",
+        "source_ids": [
+          "S40"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "中央经济工作会议精神学习贯彻",
+        "content": "12月21日，省政府党组会议和常务会议深入学习贯彻中央经济工作会议精神，强调牢牢把握明年经济工作的总体要求、政策取向和重点任务，以实绩实效迎接党的二十一大胜利召开。",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "省第十四次党代会时间节点",
+        "content": "省第十四次党代会是在中国共产党成立105周年的重要节点、辽宁夯实基础、全面发力的关键时期召开的一次十分重要的会议，谋划辽宁未来五年发展大计。",
+        "source_ids": [
+          "S6",
+          "S9"
+        ]
+      },
+      {
+        "title": "辽宁经济运行态势",
+        "content": "1至11月，全省经济运行止降、筑底、回升态势更加明显；省政府部署“争政策、争项目、争资金”行动，推进“十五五”规划重大工程项目和“六张网”规划建设。",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "全国示范性老年友好型社区",
+        "content": "2025年—2026年全国示范性老年友好型社区名单公布，全国1992个社区（村）入选，辽宁有80个社区上榜；截至今年11月底，辽宁省持续运营的老年助餐点已达1016家。",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "省第十四次党代会提出“让人民群众在高质量发展中共享高品质生活”。请结合辽宁实际，谈谈你的理解。",
+      "framework": [
+        "破题：高质量发展与高品质生活是辩证统一的，民生是发展的出发点和落脚点。",
+        "分析：省党代会部署“稳步提高人民生活品质，扎实推进共同富裕”，聚焦“一老一小”、就业、医疗等急难愁盼。",
+        "举例：丹东福春六社区15分钟服务圈、辽宁老年助餐点1016家等，说明民生实事可感可及。",
+        "落实：坚持人民至上，办好群众身边的“小事”，尽力而为、量力而行。",
+        "升华：以党员干部的辛苦指数换来人民群众的幸福指数。"
+      ],
+      "opening": "各位考官，看到这句话，我想到的是“发展为了人民”这六个字。高质量发展最终要体现在老百姓的日子一天更比一天好上。",
+      "material": "金句“悠悠万事，民生为大”“为民造福是最大政绩”；案例“丹东福春六社区15分钟服务圈”。"
+    },
+    "selected": [
+      {
+        "title": "东软医疗光子计数CT三机齐发",
+        "content": "12月20日，3台自主研发的NeuViz P10宽体光子计数CT从沈阳发往大连、宁夏、浙江，标志着国产光子CT从取证走向规模交付，辐射剂量较传统CT最高降低90%。",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "title": "盘锦大米溯源直播香飘江阴",
+        "content": "12月15日，盘锦与江阴开展产地溯源直播，签订线上直播及展厅销售合作协议；盘锦大米品牌价值达649.22亿元，连续8年位居辽宁省农产品区域公用品牌榜首。",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "习近平分别听取李家超和岑浩辉述职报告",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348314.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "宣布省委有关任职决定",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348316.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "深入学习贯彻中央经济工作会议精神 落实省第十四次党代会部署 研究做好下步经济工作",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348319.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "王新伟会见中金公司董事长陈亮",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348320.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "省政协举行党组会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348321.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "省政协举行党组扩大会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348322.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "让人民群众的日子一天更比一天好",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348317.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S8",
+      "title": "省十四届人大常委会召开党组会议和第八十九次主任会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348323.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S9",
+      "title": "省人大常委会党组召开扩大会议传达学习贯彻省第十四次党代会精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348324.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S10",
+      "title": "省委常委所在部门传达学习省第十四次党代会精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348325.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S11",
+      "title": "在高质量发展中共享高品质生活",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348328.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S12",
+      "title": "辽宁省“最美人物”2026年度盛典举行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348329.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S13",
+      "title": "国家三大通道物流可信数据互联互通成果在大连发布",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348330.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S14",
+      "title": "先让砍树后让栽树，该听谁的？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348331.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S15",
+      "title": "抚顺警方打掉两个新型网络涉恶犯罪团伙",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348333.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S16",
+      "title": "铆足干劲 冲刺收官",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348335.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S17",
+      "title": "体量不大，何以成为“全国首个”？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348337.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S18",
+      "title": "AI猫火在懂人心",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348338.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S19",
+      "title": "破卷而出",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348339.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S20",
+      "title": "网红新品，成本账该咋算？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348340.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S21",
+      "title": "“中国造”带给世界的普惠方案",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348341.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S22",
+      "title": "养老友好，都藏在老人够得着的地方",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348342.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S23",
+      "title": "诚意，不止15分钟",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348343.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S24",
+      "title": "增长新引擎 转型如何蓄动能",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348345.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S25",
+      "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348346.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S26",
+      "title": "会宁地震灾区有序调拨捐赠物资",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348347.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S27",
+      "title": "国际社会应高度警惕",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348348.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S28",
+      "title": "海军辽宁舰编队完成远海实战化训练",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348349.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S29",
+      "title": "新上市药品首发有新规",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348350.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S30",
+      "title": "持之以恒推进全面从严治党是全党的共同政治责任",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348355.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S31",
+      "title": "切实把党的创新理论转化为实践力量",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348354.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S32",
+      "title": "加快推进科技创新与产业创新深度融合",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348356.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S33",
+      "title": "坚持以党的政治建设为统领",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348357.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S34",
+      "title": "耕耘山海间  北纬39°上的新答卷",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348358.html",
+      "page": "06",
+      "page_name": "地方新闻·大连"
+    },
+    {
+      "id": "S35",
+      "title": "东软医疗三机齐发实现规模交付",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348360.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S36",
+      "title": "抚顺特钢高温合金获34项专利",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348361.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S37",
+      "title": "产地溯源直播盘锦大米香飘江阴",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348362.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S38",
+      "title": "加紧打造特色冰雪景观",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348363.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S39",
+      "title": "锦州两部地方条例明年1月起施行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348364.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S40",
+      "title": "“月月修”变成了“一年半免检”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348365.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S41",
+      "title": "公告",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348359.html",
+      "page": "07",
+      "page_name": "各地"
+    },
+    {
+      "id": "S42",
+      "title": "废旧家具到底该往哪儿扔",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348366.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S43",
+      "title": "医保“比价神器”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348367.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S44",
+      "title": "大连居民有了专属运动方案",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348368.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S45",
+      "title": "校园智慧食堂上线 手机就能点单",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348369.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S46",
+      "title": "千余就业援助岗位送到家门口",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348370.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S47",
+      "title": "文档里弹出的“学校通知”也能骗走钱",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348371.html",
+      "page": "08",
+      "page_name": "民生"
+    },
+    {
+      "id": "S48",
+      "title": "给老人的钱袋子上把“安全锁”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/22/content_348372.html",
+      "page": "08",
+      "page_name": "民生"
+    }
+  ]
+}
