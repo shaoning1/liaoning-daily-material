@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-23",
+  "payload": {
+    "main_line": "省党代会精神落地生根，统筹发展和安全，以产业升级、民生改善、文化强省支撑辽宁全面振兴。",
+    "memory_hook": "党代会部署 → 产业体系 → 安全底线 → 民生信访 → 文化强省",
+    "tags": [
+      "辽宁振兴",
+      "省第十四次党代会",
+      "现代化产业体系",
+      "统筹发展和安全",
+      "基层治理与民生",
+      "文化强省"
+    ],
+    "topics": [
+      {
+        "title": "现代化产业体系：辽宁必答题",
+        "keywords": [
+          "现代化产业体系",
+          "智改数转",
+          "新质生产力",
+          "2211"
+        ],
+        "what": "省第十四次党代会强调统筹传统产业转型升级和战略性新兴产业培育壮大，加快构建具有辽宁特色优势的现代化产业体系；省科技厅编制原子级制造、量子科技、脑机接口等5个重点产业链图谱，支持未来产业研发项目105项。",
+        "why": "产业转型升级是辽宁必须闯的关、必须答的题，直接关系全面振兴的物质技术基础。",
+        "angles": [
+          "传统产业不是包袱，'智改数转'能焕发新动能",
+          "以链式思维推动产业集群、产业链和经营主体协同发展",
+          "因地制宜发展新质生产力，超前布局未来产业"
+        ],
+        "linking": "金句'推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题'；案例'本钢新一代热冲压钢全球首发'",
+        "use_cases": "申论产业升级、新质生产力；面试谈辽宁振兴、科技创新",
+        "domain": "economy",
+        "special": [
+          "全面振兴",
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S10",
+          "S29"
+        ]
+      },
+      {
+        "title": "统筹发展和安全：必答题",
+        "keywords": [
+          "统筹发展和安全",
+          "中央经济工作会议",
+          "风险防范",
+          "能源安全"
+        ],
+        "what": "中央经济工作会议明确2027年经济工作要把握好几个重大问题，'统筹发展和安全'居于重要位置；会议提出有序化解存量风险、有效防范增量风险，加强对人工智能就业影响的监测评估和有效应对。",
+        "why": "安全是发展的前提，发展是安全的保障，复杂环境下必须把两者辩证统一、双向赋能。",
+        "angles": [
+          "发展和安全不是非此即彼的选择题，而是统筹兼顾的必答题",
+          "风险处置不是简单'踩刹车'，要在化解风险中为发展腾挪空间",
+          "把安全防线构筑在风险形成之前"
+        ],
+        "linking": "金句'安全是发展的前提，发展是安全的保障'；案例'抚顺石化'吹哨人'奖'",
+        "use_cases": "申论安全发展、风险治理；面试谈统筹发展与安全",
+        "domain": "politics",
+        "special": [
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S2",
+          "S23",
+          "S21"
+        ]
+      },
+      {
+        "title": "信访为民：送上门群众工作",
+        "keywords": [
+          "信访工作",
+          "群众路线",
+          "案结事了",
+          "事心双解"
+        ],
+        "what": "12月22日，省委书记许昆林到盘锦市兴隆台区综治中心接待5批来访群众，强调用心用情用力做好信访工作，深入推进信访积案和突出问题实质性化解。",
+        "why": "信访是党和政府密切联系群众的桥梁纽带，事关民生福祉、发展大局和社会稳定。",
+        "angles": [
+          "信访是送上门来的群众工作，要站稳群众立场、厚植为民情怀",
+          "坚持'法、理、情'并用，在法治轨道上定分止争",
+          "用好信访工作'晴雨表'，推动'一类事'治理"
+        ],
+        "linking": "金句'信访是送上门来的群众工作'；案例'沈阳于洪区甘官村回迁安置'",
+        "use_cases": "申论基层治理、群众工作；面试谈信访、矛盾化解",
+        "domain": "society",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S3",
+          "S36"
+        ]
+      },
+      {
+        "title": "文化强省：以文铸魂兴业惠民",
+        "keywords": [
+          "文化强省",
+          "文旅体商融合",
+          "文化原创力",
+          "廉洁文化"
+        ],
+        "what": "省委宣传部部务会（扩大）会议传达学习省第十四次党代会精神，强调落实'加快建设高水平文化强省'部署，以文铸魂、以文兴业、以文惠民，推进文旅体商融合发展。",
+        "why": "文化强省建设是全面振兴的精神支撑，文旅体商融合是培育新增长点的重要抓手。",
+        "angles": [
+          "以文铸魂、以文兴业、以文惠民，增强精神凝聚力",
+          "推进文旅体商融合发展，把文化资源转化为发展优势",
+          "用微短剧等新载体讲好辽宁故事"
+        ],
+        "linking": "金句'以文铸魂、以文兴业、以文惠民'；案例'廉洁文化微短剧《规矩之内之我的科长不对劲》'",
+        "use_cases": "申论文化自信、文旅融合；面试谈文化强省",
+        "domain": "culture",
+        "special": [
+          "文体旅商"
+        ],
+        "source_ids": [
+          "S9",
+          "S44",
+          "S17"
+        ]
+      },
+      {
+        "title": "AI赋能：饭碗换种端法",
+        "keywords": [
+          "人工智能",
+          "就业影响",
+          "智改数转",
+          "人机共生"
+        ],
+        "what": "中央经济工作会议明确把'加强对人工智能就业影响的监测评估和有效应对'作为强化就业优先政策的重点；大连冬招会120余家企业带来2700余个岗位，AI能力从加分项变为上岗门槛。",
+        "why": "AI深度赋能千行百业，既创造新岗位也带来转型压力，关系就业优先和民生底线。",
+        "angles": [
+          "岗位竞聘不在人和AI之间，而在会用AI的人与不会用AI的人之间",
+          "构建就业友好型发展方式，加强监测评估和有效应对",
+          "终身学习和培训将成为常态"
+        ],
+        "linking": "金句'加强对人工智能就业影响的监测评估和有效应对'；案例'辽港集团AI+（近）零碳全自动化集装箱码头'",
+        "use_cases": "申论就业、数字经济；面试谈AI与就业",
+        "domain": "economy",
+        "special": [
+          "人才青年",
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S46",
+          "S15",
+          "S48"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "安全是发展的前提，发展是安全的保障。",
+        "usage": "统筹发展和安全、风险治理",
+        "how": "开头亮观点或结尾升华，可接'发展和安全从来不是非此即彼的选择题'。",
+        "source": "辽宁日报《安全是发展的前提 发展是安全的保障》",
+        "source_ids": [
+          "S2",
+          "S23"
+        ]
+      },
+      {
+        "text": "发展和安全，从来不是非此即彼的选择题，而是统筹兼顾的必答题。",
+        "usage": "安全发展、辩证思维",
+        "how": "用于分论点或面试破题，强调统筹兼顾。",
+        "source": "辽宁日报《安全是发展的前提 发展是安全的保障》",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "text": "信访是送上门来的群众工作。",
+        "usage": "群众工作、基层治理、信访",
+        "how": "面试谈信访或群众工作时直接引用，接'要站稳群众立场，厚植为民情怀'。",
+        "source": "辽宁日报关于省委书记许昆林接访的报道",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "真正实现信访问题'案结事了'、信访群众'事心双解'。",
+        "usage": "矛盾化解、群众满意度",
+        "how": "用于基层治理、信访工作结尾，强调实质化解。",
+        "source": "辽宁日报关于省委书记许昆林接访的报道",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "以文铸魂、以文兴业、以文惠民。",
+        "usage": "文化强省、文化自信",
+        "how": "文化类大作文分论点或结尾，三个短语可分别展开。",
+        "source": "省委宣传部部务会（扩大）会议报道",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "text": "推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题。",
+        "usage": "产业升级、现代化产业体系",
+        "how": "做标题或开头，点明闯关答题的责任感。",
+        "source": "辽宁日报报道组《加快构建具有辽宁特色优势的现代化产业体系》",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "text": "加强对人工智能就业影响的监测评估和有效应对。",
+        "usage": "AI与就业、就业优先政策",
+        "how": "申论谈AI影响或就业政策时引用，接'构建就业友好型发展方式'。",
+        "source": "中央经济工作会议部署（据辽宁日报报道）",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "text": "岗位竞聘不在人和AI之间，而在会用AI的人与不会用AI的人之间。",
+        "usage": "AI素养、终身学习、就业转型",
+        "how": "面试谈AI与就业时用于收束，强调主动学习。",
+        "source": "辽宁日报《AI来了 饭碗换了种端法》",
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "本钢新一代热冲压钢全球首发",
+        "one_line": "本钢全球首发锌铝镁镀层热冲压钢PHS2000ZM，强度达2000兆帕级，为汽车轻量化开辟新路径。",
+        "details": "依托鞍钢集团重大科技项目'热冲压钢低碳产品开发与应用技术研究'，历时4年系统攻关；相较于1500MPa级产品，结构件可减重10%至30%；可与裸板、铝硅产品共线生产，用户不改变现有工艺装备即可切换使用；基料已完成中国及欧美重点区域自主知识产权布局。",
+        "lesson": "传统产业不是包袱，立足家底、咬住创新，老资源可以变成新材料；关键核心技术攻关要落到具体产品上。",
+        "usage": "产业升级、科技创新、新质生产力、辽宁制造",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "title": "抚顺石化'吹哨人'奖",
+        "one_line": "抚顺石化设立'吹哨人'奖，鼓励一线员工上报隐患，最高奖励5万元，已认定避免事故52起。",
+        "details": "今年年初设立，截至目前总经理已签发11份嘉奖令，兑现奖励40多万元；近日又将设计审查、检验检测等技术环节纳入奖励范畴，扩大覆盖面。",
+        "lesson": "安全治理不能只靠监管'抽检'，要把一线员工和广大群众变成安全'吹哨人'，形成专群结合、群防群治的防线；给激励、给保护、给便利、给回音。",
+        "usage": "安全生产、基层治理、风险防范、群众参与",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "title": "辽港集团AI+（近）零碳全自动化集装箱码头",
+        "one_line": "辽港集团首发运营AI+（近）零碳全自动化集装箱码头，多项国内首创智慧绿色港口成果集中亮相。",
+        "details": "完成全部8台岸桥远控升级、24台轨道吊自动化改造，40台无人集卡投产运营、流动机械全电动化；大型船舶配载方案输出时长由4小时至8小时压缩至5分钟以内，单机作业效率提升4.5%，船舶即到即靠率提高2.1%，船舶、集卡在港时长同步下降4%；岸桥、轨道吊、集卡、空箱叉车100%纯电驱动，港内作业零尾气、零排放。",
+        "lesson": "AI赋能传统产业，既能提效率又能促绿色转型；场景化应用是技术落地的关键。",
+        "usage": "数字经济、绿色转型、智慧港口、新质生产力",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "中央经济工作会议",
+        "content": "明确2027年经济工作要把握好几个重大问题，'统筹发展和安全'居于重要位置；提出有序化解存量风险、有效防范增量风险，加强对人工智能就业影响的监测评估和有效应对。",
+        "source_ids": [
+          "S2",
+          "S23",
+          "S46"
+        ]
+      },
+      {
+        "title": "省第十四次党代会",
+        "content": "部署今后五年全省振兴发展重点任务，强调统筹传统产业转型升级和战略性新兴产业培育壮大，加快构建具有辽宁特色优势的现代化产业体系；提出加快建设高水平文化强省。",
+        "source_ids": [
+          "S10",
+          "S9"
+        ]
+      },
+      {
+        "title": "省委书记盘锦接访",
+        "content": "12月22日，省委书记许昆林到盘锦市兴隆台区综治中心接待5批来访群众，强调用心用情用力做好信访工作，深入推进信访积案和突出问题实质性化解。",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "中国原子能科学研究院葫芦岛基地核科技创新发展大会",
+        "content": "12月22日在葫芦岛基地建设现场召开，现场发布葫芦岛市核产业总体规划和支持人才发展若干措施，举行原子能院加速器工程学科与技术研究中心学术委员会成立仪式，9个重点合作项目集中签约。",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "省第十四次党代会提出加快构建具有辽宁特色优势的现代化产业体系。请结合辽宁实际，谈谈如何统筹传统产业转型升级和战略性新兴产业培育壮大。",
+      "framework": [
+        "破题：产业转型升级是辽宁必须闯的关、必须答的题，关系全面振兴物质技术基础。",
+        "分析：辽宁工业根基深厚、产业场景富集，传统产业不是包袱，'智改数转'能焕发新动能；同时要超前布局未来产业。",
+        "举措：以链式思维推动产业集群、产业链和经营主体协同发展；编制强链补链延链图谱，精准对接供需；支持企业加大研发投入。",
+        "保障：优化营商环境，深化央地合作，促进人才链与创新链、产业链深度融合。",
+        "升华：因地制宜发展新质生产力，把比较优势转化为竞争优势。"
+      ],
+      "opening": "各位考官，省党代会把建设现代化产业体系作为辽宁必须答的题，我认为关键在统筹二字：传统产业要'老树发新枝'，新兴产业要'新苗成大树'。",
+      "material": "金句'推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题'；案例'本钢新一代热冲压钢全球首发'；省科技厅编制5个重点产业链图谱、支持未来产业研发项目105项。"
+    },
+    "selected": [
+      {
+        "title": "虚拟电厂：'看不见的电厂'",
+        "content": "沈阳数智能源发展有限公司虚拟电厂项目通过省发展改革委审核，成为《辽宁省虚拟电厂管理办法（试行）》施行后首批获批项目之一，计划2027年年底前接入容量100兆瓦；今年4月辽宁新能源装机规模首次超越火电。",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "title": "东北大秧歌离出圈还差几步",
+        "content": "评论认为东北大秧歌具备出圈可能，需适度改编、融入冰雪旅游，把原生态的热闹翻译成全国观众看得懂、记得住、愿意传的表达。",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "研究部署甘肃会宁抗震救灾工作",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348485.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "安全是发展的前提 发展是安全的保障",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348484.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "用心用情用力做好信访工作 切实维护群众合法权益促进社会和谐稳定",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348487.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "中国原子能科学研究院葫芦岛基地第三届核科技创新发展大会暨加速器学科与产业发展推进会召开",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348490.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "省政协举行党组会议暨主席会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348491.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "省政协举行主席会议",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348493.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "营造更加清明清朗的政治生态",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348486.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S8",
+      "title": "以实干实绩在辽宁全面振兴中挑大梁打头阵",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348489.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S9",
+      "title": "省委常委所在部门传达学习省第十四次党代会精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348492.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S10",
+      "title": "加快构建具有辽宁特色优势的现代化产业体系",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348494.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S11",
+      "title": "我省持续推进中高职思政课一体化建设",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348495.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S12",
+      "title": "​沈铁12月28日起实行“新图”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348496.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S13",
+      "title": "“被自愿”的轮值，该叫停了",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348497.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S14",
+      "title": "无人机集群灭火装备亮相国家级实战演习",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348498.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S15",
+      "title": "AI让港口更“聪明”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348499.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S16",
+      "title": "“看不见的电厂”，真香！",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348503.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S17",
+      "title": "东北大秧歌，离出圈还差几步？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348504.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S18",
+      "title": "盲目“智”信",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348505.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S19",
+      "title": "沈阳的美好，被这样“看见”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348506.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S20",
+      "title": "百亿项目叫停，美式管制自相矛盾",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348507.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S21",
+      "title": "安全生产，用好“流动哨”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348508.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S22",
+      "title": "沈阳，低空“起飞”！",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348509.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S23",
+      "title": "安全是发展的前提 发展是安全的保障",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348511.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S24",
+      "title": "商务部回应美2026年出口管制现代化法案",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348512.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S25",
+      "title": "吃饺子 过冬至",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348513.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S26",
+      "title": "“万里同归——新时代文物追索返还成果展”开幕",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348514.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S27",
+      "title": "前11个月交通出行622.8亿人次",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348515.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S28",
+      "title": "我国快递年业务量首次突破2000亿件",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348516.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S29",
+      "title": "指甲盖大小能承受数十吨重压 本钢新一代热冲压钢全球首发",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348520.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S30",
+      "title": "这家“黑灯工厂”专门给算力中心散热",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348521.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S31",
+      "title": "大连地区首单保税转口柴油业务落地",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348522.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S32",
+      "title": "鲅鱼圈至中东外贸钢材航线开通",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348523.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S33",
+      "title": "铁岭企业今年签订产学研合作协议10项总额超2000万元",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348524.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S34",
+      "title": "六方联动 现场解决海洋牧场重建难题",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348525.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S35",
+      "title": "工会帮就业 万余岗位等你来",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348526.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S36",
+      "title": "406户拆迁村民年底前选好了新房",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348527.html",
+      "page": "05",
+      "page_name": "各地"
+    },
+    {
+      "id": "S37",
+      "title": "迎战寒潮大考  守护万家灯火",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348528.html",
+      "page": "06",
+      "page_name": "专刊"
+    },
+    {
+      "id": "S38",
+      "title": "中国长城资产管理股份有限公司辽宁省分公司与欧中发债权转让暨债务催收联合公告",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348529.html",
+      "page": "06",
+      "page_name": "专刊"
+    },
+    {
+      "id": "S39",
+      "title": "凌海工业“壮腰”之变",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348531.html",
+      "page": "07",
+      "page_name": "地方新闻·锦州"
+    },
+    {
+      "id": "S40",
+      "title": "文学的分量，藏在“含人量”里",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348532.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S41",
+      "title": "“群众美术摄影书法作品展”在沈开展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348533.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S42",
+      "title": "“由心而歌”音乐会在沈唱响",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348534.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S43",
+      "title": "《告别干眼》入选“中国好书”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348535.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S44",
+      "title": "短剧“科长不对劲”，笑点之中见规矩",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348536.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S45",
+      "title": "“追梦”创作文献展在鲁美举办",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348537.html",
+      "page": "08",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S46",
+      "title": "AI来了 饭碗换了种端法",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348538.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S47",
+      "title": "家访社区共享会客厅",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348539.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S48",
+      "title": "万余高校学生团队交出AI应用成绩单",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348540.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S49",
+      "title": "沈阳方城城门征集原创春联",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348541.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S50",
+      "title": "本溪举办高校毕业生专场招聘会",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348542.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S51",
+      "title": "南方海牛为啥在大连海边“安家落户”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348543.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S52",
+      "title": "冰上帆船 锦州开帆",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348544.html",
+      "page": "09",
+      "page_name": "民生"
+    },
+    {
+      "id": "S53",
+      "title": "东北口音是我们最沉的乡愁",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348545.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S54",
+      "title": "百姓读得懂的才是好诗",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348546.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S55",
+      "title": "雪满北疆",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348547.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S56",
+      "title": "冬至食鲜",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348548.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S57",
+      "title": "穿尘之光",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348549.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S58",
+      "title": "糖葫芦和手闷子",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348550.html",
+      "page": "10",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S59",
+      "title": "支持民营企业融入和服务国家重大战略",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348552.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S60",
+      "title": "日媒披露日本防卫预算将连续第15年创新高",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348553.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S61",
+      "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348554.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S62",
+      "title": "流光溢彩 冰雪童话",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348555.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S63",
+      "title": "伊朗称将报复针对伊朗的暗杀行动",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348556.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S64",
+      "title": "法国企业拟用机器人在太空组装数据中心",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348557.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S65",
+      "title": "我国电动汽车充电基础设施总数超2600万个",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348558.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S66",
+      "title": "多部门联合印发《节水技术和装备指导目录》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348559.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S67",
+      "title": "OpenAI向合作伙伴开放新模型",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348560.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S68",
+      "title": "百万元“抗癌针”诊疗服务收费有新标准",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348561.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S69",
+      "title": "巴拿马举行仪式悼念美军入侵遇难者",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348562.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    },
+    {
+      "id": "S70",
+      "title": "港交所推出先进制造指数",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/23/content_348563.html",
+      "page": "12",
+      "page_name": "国内·国际"
+    }
+  ]
+}
