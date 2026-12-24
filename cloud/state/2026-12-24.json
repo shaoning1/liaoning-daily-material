@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-24",
+  "payload": {
+    "main_line": "省第十四次党代会精神落地生根，营商环境、产业转型、冰雪经济、民生保障同步发力。",
+    "memory_hook": "党代会定蓝图 → 营商环境立招牌 → 专精特新强制造 → 冰雪文旅促消费 → 民生保障暖人心",
+    "tags": [
+      "辽宁振兴",
+      "省第十四次党代会",
+      "营商环境",
+      "现代化产业体系",
+      "冰雪经济",
+      "民生保障"
+    ],
+    "topics": [
+      {
+        "title": "省党代会：未来五年振兴蓝图",
+        "keywords": [
+          "省第十四次党代会",
+          "五大安全",
+          "六图景",
+          "三个期"
+        ],
+        "what": "中国共产党辽宁省第十四次代表大会在沈阳召开，报告提出今后五年奋斗目标：形成产业蝶变升级、创新活力迸发、文化魅力彰显、区域协同共进、生态秀美宜人、人民富足安康的振兴发展新图景，维护国家“五大安全”能力明显提升。",
+        "why": "省党代会是辽宁未来五年发展的总纲领，报告中的目标、判断、要求是申论和面试的核心素材。",
+        "angles": [
+          "辽宁处于战略机遇期、聚力攻坚期、重要窗口期，机遇大于挑战",
+          "把推动高质量发展作为必由之路，把增进民生福祉作为价值追求",
+          "把改革开放作为关键一招，把统筹发展和安全作为内在要求"
+        ],
+        "linking": "金句1“推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题”；案例1锦州凌河区老城区“长”出新工业",
+        "use_cases": "申论大作文开头结尾、面试“如何理解省党代会报告”、辽宁振兴主题",
+        "domain": "politics",
+        "special": [
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "营商环境：振兴发展的生命线",
+        "keywords": [
+          "五个环境",
+          "金字招牌",
+          "信用修复",
+          "免申即享"
+        ],
+        "what": "省党代会报告提出“坚持把优化营商环境作为振兴发展的生命线”，建设政策、市场、政务、法治、人文“五个环境”；12月23日省市场监管局发布会通报，今年以来为11.59万户经营主体完成信用修复，同比增长76.95%，办理轻微免罚案件2317件。",
+        "why": "营商环境是辽宁振兴的“金字招牌”，数据翔实、案例具体，是申论和面试的高频考点。",
+        "angles": [
+          "营商环境只有更好，没有最好，要以钉钉子精神消除顽瘴痼疾",
+          "让国企敢干、民企敢闯、外企敢投",
+          "把政策力度转化为惠企温度，让守信者一路畅通、失信者寸步难行"
+        ],
+        "linking": "金句2“营商环境只有更好，没有最好”；案例2省市场监管局信用修复与轻微免罚",
+        "use_cases": "营商环境、民营经济、干部作风、政务服务类题目",
+        "domain": "economy",
+        "special": [
+          "营商环境",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S3",
+          "S22"
+        ]
+      },
+      {
+        "title": "专精特新：先进制造业强链补链",
+        "keywords": [
+          "专精特新",
+          "小巨人",
+          "智改数转",
+          "强链补链延链"
+        ],
+        "what": "12月22日，省长王新伟到营口和葫芦岛调研专精特新企业、先进制造业发展和安全生产工作，强调梯度培育专精特新企业，推动更多专精特新企业融入大企业供应链、创新链、价值链，构建以先进制造业为骨干的现代化产业体系。",
+        "why": "专精特新是辽宁制造业转型升级的关键抓手，与省党代会“现代化产业体系”部署一脉相承。",
+        "angles": [
+          "支持企业深耕细分赛道、加强关键技术攻关",
+          "推动“整机—零部件—材料”联动发展",
+          "坚持智能化、绿色化、融合化方向，向产业链下游高附加值环节延伸"
+        ],
+        "linking": "金句3“推进产业转型升级是辽宁必须要闯的关”；案例1锦州凌河区凯美能源“一企带一链”",
+        "use_cases": "产业升级、科技创新、制造业高质量发展类题目",
+        "domain": "economy",
+        "special": [
+          "现代化产业体系",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "title": "冰雪经济：十五冬测试赛开赛",
+        "keywords": [
+          "十五冬",
+          "冰壶测试赛",
+          "冰雪季",
+          "文旅体商融合"
+        ],
+        "what": "12月22日，2026—2027赛季全国冰壶联赛辽宁大连金普站开赛，这是“十五冬”首场测试赛；12月23日，省文旅厅在北京举行2026—2027冰雪季发布会，构建“1+14+100+N”冰雪活动体系，推出十大精品线路。",
+        "why": "冰雪经济是辽宁文旅体商融合的重要增量，测试赛检验办赛能力，冰雪季拉动消费。",
+        "angles": [
+          "以测促练、以赛备战，淬炼办赛硬实力",
+          "以赛引流，把赛事流量转化为消费增量",
+          "辽宁冰雪“不太冷、不太远、不太难、不太贵”的比较优势"
+        ],
+        "linking": "金句4“以测促练、以赛备战”；案例3大连冰壶测试赛“一馆四用”",
+        "use_cases": "文旅体商融合、冰雪经济、消费提振、大型赛事筹办类题目",
+        "domain": "culture",
+        "special": [
+          "文体旅商",
+          "全面振兴"
+        ],
+        "source_ids": [
+          "S21",
+          "S54",
+          "S56",
+          "S58"
+        ]
+      },
+      {
+        "title": "民生保障：生育服务包与完整社区",
+        "keywords": [
+          "生育服务包",
+          "零自付",
+          "完整社区",
+          "一老一小"
+        ],
+        "what": "沈阳自10月1日起、大连自12月1日起落地“住院分娩生育服务包”，取消住院分娩起付标准，服务包内合规费用“零自付”；沈阳“十五五”期间计划建成不少于70个完整社区，2026年13个点位达标。",
+        "why": "生育支持和完整社区是“一老一小”民生保障的具体抓手，体现以人民为中心的发展思想。",
+        "angles": [
+          "在发展中保障和改善民生，让人民群众共享高品质生活",
+          "不搞大拆大建，盘活存量空间配齐服务配套",
+          "从产检、辅助生殖到生育津贴，一路管到育儿环节"
+        ],
+        "linking": "金句5“让人民群众在高质量发展中共享高品质生活”；案例2省市场监管局信用修复（民生服务温度）",
+        "use_cases": "民生保障、生育支持、社区治理、城市更新类题目",
+        "domain": "society",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S42",
+          "S46"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题。",
+        "usage": "产业升级、现代化产业体系、担当作为",
+        "how": "做标题、分论点或开头，点明“闯关答题”的责任感",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "营商环境只有更好，没有最好。",
+        "usage": "营商环境、干部作风、民营经济",
+        "how": "放在营商环境类大作文结尾或面试收束，接“以钉钉子精神消除顽瘴痼疾”",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "让营商环境成为辽宁全面振兴的“金字招牌”。",
+        "usage": "营商环境、招商引资、辽宁振兴",
+        "how": "开头亮观点或结尾升华，可接“五个环境”",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "以测促练、以赛备战，辽宁正以万全准备、昂扬姿态，静候“十五冬”冰雪盛会如约而至。",
+        "usage": "冰雪经济、大型赛事筹办、文旅体商融合",
+        "how": "赛事筹办类题目结尾，或冰雪经济主题升华",
+        "source": "辽宁日报《测试赛里聆听“十五冬”的脚步》",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "text": "让人民群众在高质量发展中共享高品质生活。",
+        "usage": "民生保障、共同富裕、一老一小",
+        "how": "民生类大作文开头或结尾，可接具体民生举措",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "让多劳者多得、技高者多得、创新者多得。",
+        "usage": "就业、技能人才、收入分配、共同富裕",
+        "how": "写技能培训、产业工人、创新创业；可接“技能导向薪酬分配制度”",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "旗帜鲜明为担当者担当、为负责者负责、为干事者撑腰。",
+        "usage": "党建、干部作风、容错纠错、担当作为",
+        "how": "面试或申论谈干部激励；可接“让想干事、能干事、干成事的人有舞台”",
+        "source": "省第十四次党代会报告",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "公共服务提质增效，未必都要铺新摊子、建新体系，盘活存量、跨界协同、规范创新，同样能释放可观的民生红利。",
+        "usage": "基层治理、公共服务、改革创新",
+        "how": "公共服务类题目结尾，或作为“借网发力”观点的支撑",
+        "source": "辽宁日报《“最后一公里”有了新打法》",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "锦州凌河区：老城区“长”出新工业",
+        "one_line": "土地资源紧、环境约束强的老城区，以“工业立区”破题，向存量要空间、向链主聚产业。",
+        "details": "盘活存量资产15处、18.3万平方米，引导企业“工业上楼”；规模以上工业企业从9家增至19家，2026年规模以上工业总产值超18亿元、同比增长5.2%；凯美电子项目从3月拿地到5月开工仅用两个月，实现“拿地即开工”；502个事项实现“立等可取”，491个事项“一次不用跑”。",
+        "lesson": "老城区发展新工业，关键不在铺摊子、拼政策，而在集约化、链条化、特色化，把营商环境变成比较优势。",
+        "usage": "产业升级、城市更新、营商环境、老城区转型",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "title": "省市场监管局：信用修复与轻微免罚",
+        "one_line": "以“有温度”的执法服务为经营主体减负松绑，让失信者有机会修复、轻微违法者免于处罚。",
+        "details": "今年以来为11.59万户经营主体办理信用修复，总数同比增长76.95%；办理轻微免罚案件2317件；投放贷款157.3亿元，惠及个体工商户2.5万户；3952户个体工商户通过“个转企”转型升级。",
+        "lesson": "监管执法既要有力度，更要有温度；信用修复和柔性执法能激发经营主体活力。",
+        "usage": "营商环境、法治政府、民营经济、市场监管",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "title": "大连冰壶测试赛：“一馆四用”盘活场馆",
+        "one_line": "“十五冬”首场测试赛以全要素实战检验办赛能力，赛后场馆采用“一馆四用”模式服务全民健身。",
+        "details": "大连冰上运动中心是辽宁省首家专业冰壶场馆，设61米×31米国际标准竞赛冰面、1008个观赛席位；测试赛为期9天，全国15个省区市42支队伍、200余名运动员参赛；赛后采用“一馆四用”模式，可适配冰壶、花样滑冰、短道速滑、冰球等项目，面向大众开放。",
+        "lesson": "大型赛事筹办要“以测促练、以赛备战”，赛后场馆要盘活资源、持续服务全民健身。",
+        "usage": "冰雪经济、大型赛事筹办、文旅体商融合、公共资源利用",
+        "source_ids": [
+          "S54",
+          "S58"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "辽宁省第十四次党代会",
+        "content": "中国共产党辽宁省第十四次代表大会在沈阳召开，报告提出今后五年奋斗目标：形成产业蝶变升级、创新活力迸发、文化魅力彰显、区域协同共进、生态秀美宜人、人民富足安康的振兴发展新图景；辽宁处于战略机遇期、聚力攻坚期、重要窗口期。",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "省委经济工作会议",
+        "content": "省委经济工作会议于12月24日在沈阳举行，主要任务是全面贯彻落实中央经济工作会议精神，总结今年经济工作，分析当前经济形势，部署明年经济工作。",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "title": "全国老干部工作先进集体和先进个人表彰大会",
+        "content": "12月23日在京召开，习近平作出重要指示，强调强化政治引领、管理监督、激励关怀，努力让广大老干部生活幸福、老有所为；大会对99个先进集体和297名先进个人进行表彰。",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "title": "辽宁冰雪季发布会",
+        "content": "12月23日，省文旅厅在北京举行2026—2027冰雪季辽宁文旅发布会，构建“1+14+100+N”冰雪活动体系，14个市联动开展“一市一品”特色活动，整合100项冬季优质产品，从今年12月延续至明年3月。",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "省党代会提出“坚持把优化营商环境作为振兴发展的生命线”。请结合辽宁实际，谈谈你的理解。",
+      "framework": [
+        "破题：营商环境是生产力、竞争力，对辽宁既是政治命题，也是发展命题、作风命题。",
+        "分析：为什么是“生命线”——营商环境背后是市场信心、人才流向和发展预期；辽宁以“五个环境”为抓手，信用修复11.59万户、轻微免罚2317件等数据印证成效。",
+        "分析：怎么建设——政策、市场、政务、法治、人文“五个环境”一起抓；把“免申即享”“综合查一次”“扫码入企”等管用办法固化为制度。",
+        "落实：立足岗位，既做“服务员”也做“监督员”，把企业的事当自己的事，把“不能办”变成“怎么办”。",
+        "升华：营商环境只有更好，没有最好；以钉钉子精神久久为功，让营商环境成为辽宁全面振兴的“金字招牌”。"
+      ],
+      "opening": "各位考官，看到这句话，我首先想到三个词：生命线、竞争力、长期主义。对辽宁来说，优化营商环境不是一项阶段性任务，而是关乎前途的战略性命题。",
+      "material": "金句2“营商环境只有更好，没有最好”；案例2省市场监管局信用修复与轻微免罚（11.59万户信用修复、2317件轻微免罚）。"
+    },
+    "selected": [
+      {
+        "title": "盘锦公交“捎带快递”：借网发力打通“最后一公里”",
+        "content": "盘锦18条城乡公交线路“捎带快递”，公交、邮政、快递三方资源整合，单件配送成本从1.2元降到0.85元，偏远村从一周送两三趟变为天天送达。启示：公共服务提质增效未必另起炉灶，盘活存量、跨界协同同样能释放民生红利。",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "title": "辽宁四城房价“平均指数”排名靠前：市场韧性从何而来",
+        "content": "国家统计局11月70城数据显示，新建商品住宅1月至11月平均指数沈阳、大连分列全国第四、第五；二手房平均指数沈阳、大连、丹东、锦州四城全部跻身全国前十。韧性源于政策精准执行、“好房子”持续供给、营商环境改善带来的人口集聚。",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348606.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "努力塑造对外开放新格局",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348605.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "坚定不移沿着习近平总书记指引的方向阔步前进 奋力谱写中国式现代化辽宁篇章",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348607.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "坚定信心 锐意进取 真抓实干 以新担当新作为扎实推动高质量发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348608.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "培育壮大专精特新企业 推动先进制造业高质量发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348610.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "省市县政协主席座谈会召开",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348611.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "省委经济工作会议明日举行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348609.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S8",
+      "title": "紧扣实际抓好贯彻落实 齐心协力完成目标任务",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348612.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S9",
+      "title": "从“平均指数”看房产市场韧性",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348619.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S10",
+      "title": "不懂，不等于白看",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348620.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S11",
+      "title": "冰雪有约",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348621.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S12",
+      "title": "“各打五十大板”安不了人心",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348622.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S13",
+      "title": "日本的“历史包装术”毒害无穷",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348624.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S14",
+      "title": "“最后一公里”有了新打法",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348625.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S15",
+      "title": "家校共育，不是家长代劳！",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348626.html",
+      "page": "04",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S16",
+      "title": "省委统战部向党外人士通报中国共产党辽宁省第十四次代表大会精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348627.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S17",
+      "title": "汇聚起共促振兴的强大动能",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348628.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S18",
+      "title": "辽宁省第十一次台湾同胞代表会议在沈召开",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348629.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S19",
+      "title": "民建辽宁省委会十届七次全会在沈召开",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348630.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S20",
+      "title": "答好“难说”的问题",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348631.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S21",
+      "title": "辽宁向全国游客发出冰雪邀约",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348632.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S22",
+      "title": "今年以来我省为11.59万户经营主体完成信用修复",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348633.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S23",
+      "title": "速读",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348634.html",
+      "page": "05",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S24",
+      "title": "努力塑造对外开放新格局",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348635.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S25",
+      "title": "国产首台多场景通用型岩石隧道掘进机在长沙下线",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348636.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S26",
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348637.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S27",
+      "title": "航天员张志远、黎家盈、齐尚·阿里返回地球后首次公开亮相",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348638.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S28",
+      "title": "中国数学家王虹再获国际大奖",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348639.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S29",
+      "title": "全国多地将出现强降温",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348640.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S30",
+      "title": "我国互联网发展呈现新图景",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348641.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S31",
+      "title": "雪鸮现身黑龙江雪原",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348642.html",
+      "page": "06",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S32",
+      "title": "进企宣传“工伤预防”提升安全生产意识",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348643.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S33",
+      "title": "首张保税仓库电子证照落地",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348644.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S34",
+      "title": "以评促学提升员工服务能力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348645.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S35",
+      "title": "国网辽阳供电公司精准巡检保冬季供电",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348646.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S36",
+      "title": "精准服务护航绿色矿山项目送电",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348647.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S37",
+      "title": "异常堆存货物拍卖公告",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348648.html",
+      "page": "07",
+      "page_name": "综合"
+    },
+    {
+      "id": "S38",
+      "title": "锡伯家庙守着那场万里远行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348651.html",
+      "page": "08",
+      "page_name": "文化长廊"
+    },
+    {
+      "id": "S39",
+      "title": "弓守辽河畔 马归盛京城",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348652.html",
+      "page": "08",
+      "page_name": "文化长廊"
+    },
+    {
+      "id": "S40",
+      "title": "寸土生金 老城区“长”出新工业",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348653.html",
+      "page": "09",
+      "page_name": "地方新闻·锦州"
+    },
+    {
+      "id": "S41",
+      "title": "逛商超 既是社交体验也是生活方式",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348654.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S42",
+      "title": "完整社区",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348655.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S43",
+      "title": "大连“暖购跨年”活动持续19天",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348656.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S44",
+      "title": "沈阳药耗集采再度扩围惠民",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348657.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S45",
+      "title": "凤城校车动态 家长实时可见",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348658.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S46",
+      "title": "生娃免门槛费 包内零自付",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348659.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S47",
+      "title": "本溪开展冬季社会治安清查行动",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348660.html",
+      "page": "10",
+      "page_name": "民生"
+    },
+    {
+      "id": "S48",
+      "title": "草原上高耸的文学敖包",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348661.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S49",
+      "title": "“北方”，我的精神家园",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348662.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S50",
+      "title": "寒夜一灯明",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348663.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S51",
+      "title": "雪落辽西",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348664.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S52",
+      "title": "冬序潜藏",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348665.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S53",
+      "title": "追光者",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348666.html",
+      "page": "11",
+      "page_name": "北方副刊"
+    },
+    {
+      "id": "S54",
+      "title": "测试赛里聆听“十五冬”的脚步",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348667.html",
+      "page": "12",
+      "page_name": "体育新闻"
+    },
+    {
+      "id": "S55",
+      "title": "冰面藏着极致的标准",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348668.html",
+      "page": "12",
+      "page_name": "体育新闻"
+    },
+    {
+      "id": "S56",
+      "title": "冰雪热潮在全省升温",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348669.html",
+      "page": "12",
+      "page_name": "体育新闻"
+    },
+    {
+      "id": "S57",
+      "title": "辽篮止住连败主场反弹",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348670.html",
+      "page": "12",
+      "page_name": "体育新闻"
+    },
+    {
+      "id": "S58",
+      "title": "全力以赴迎接这场“大考”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/24/content_348671.html",
+      "page": "12",
+      "page_name": "体育新闻"
+    }
+  ]
+}
