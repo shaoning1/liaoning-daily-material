@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-29",
+  "payload": {
+    "main_line": "省委经济工作会议精神落地落实，信访民生、跨境电商、林草生态、低空经济与标准化建设多点突破。",
+    "memory_hook": "信访解民忧 → 电商出海忙 → 林草筑屏障 → 低空立新规 → 标准强产业",
+    "tags": [
+      "辽宁振兴",
+      "营商环境",
+      "现代化产业体系",
+      "基层治理与民生",
+      "生态文明",
+      "乡村振兴"
+    ],
+    "topics": [
+      {
+        "title": "信访积案攻坚：新官要理旧账",
+        "keywords": [
+          "信访积案",
+          "接访下访",
+          "新官要理旧账",
+          "信访工作法治化"
+        ],
+        "what": "12月28日，省委书记许昆林到大连、鞍山接待来访群众，现场研究化解信访积案，强调落实领导干部接访下访和包案制度，深入推进信访工作法治化。",
+        "why": "信访工作是送上门来的群众工作，体现正确政绩观和基层治理能力，是面试高频考点。",
+        "angles": [
+          "群众利益无小事，把急难愁盼抓在手上",
+          "新官要理旧账，主动破解历史遗留难题",
+          "信访工作法治化，确保诉求有人办、依法办"
+        ],
+        "linking": "关联金句“群众利益无小事，属地政府和有关部门要切实扛起责任”及案例“北镇市‘多问一句话’政务服务”。",
+        "use_cases": "申论基层治理、信访工作、干部作风；面试“如何化解信访积案”。",
+        "domain": "politics",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "跨境电商出海：辽宁制造闯全球",
+        "keywords": [
+          "跨境电商",
+          "B2B出口",
+          "1252培育方案",
+          "跨境电商+产业带"
+        ],
+        "what": "今年前11个月，全省跨境电商出口额达20.5亿元，同比增长43.3%，其中沈阳关区8.7亿元、增长1.4倍；沈阳海关对接《2026年辽宁跨境电商“1252”培育工作方案》，出台十项支持措施。",
+        "why": "外贸新业态是稳增长重要抓手，数据亮眼且体现“辽宁制造”出海路径，适合经济类题目。",
+        "angles": [
+          "服务跟着企业出口流程走，精准适配政策",
+          "跨境电商+产业带，把区位优势转化为产业优势",
+          "优化备案流程、创新监管模式，提升通关效率"
+        ],
+        "linking": "关联金句“通过电商平台直接承接海外批量订单，正成为‘辽宁制造’出海的重要方式”及案例“沈阳海关跨境电商服务”。",
+        "use_cases": "申论对外开放、外贸新业态、营商环境；面试“如何支持企业出海”。",
+        "domain": "economy",
+        "special": [
+          "全面振兴",
+          "营商环境"
+        ],
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "title": "林草规划：筑牢生态安全屏障",
+        "keywords": [
+          "林草规划",
+          "科尔沁沙地歼灭战",
+          "森林覆盖率",
+          "林草产业"
+        ],
+        "what": "《辽宁省“十五五”林业草原发展规划》印发，提出到2030年全省森林覆盖率达到35.7%、林草产业总产值达到800亿元；科尔沁沙地歼灭战完成综合治理任务1228万亩。",
+        "why": "生态安全是“五大安全”之一，规划目标具体、数据明确，是生态文明类必背素材。",
+        "angles": [
+          "分区施策、联防联治，以千里阻沙带为重点",
+          "生态修复与林草产业并举，促进农民增收",
+          "落实林长制，推动管护向技防、智防转型"
+        ],
+        "linking": "关联金句“森林和草原是重要的自然生态系统，对维护区域生态安全具有基础性、战略性作用”及案例“阜新化石戈镇水土保持碳汇交易”。",
+        "use_cases": "申论生态文明、乡村振兴、绿色发展；面试“如何推进科尔沁沙地治理”。",
+        "domain": "ecology",
+        "special": [
+          "生态文明",
+          "乡村振兴"
+        ],
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "title": "低空经济立法：沈阳率先破题",
+        "keywords": [
+          "低空经济",
+          "地方立法",
+          "应用场景",
+          "产业规模"
+        ],
+        "what": "《沈阳市低空经济促进条例》将于2027年1月1日起施行，是沈阳低空经济领域第一部基础性、综合性地方性法规；目前全市低空企业已达200余家、产业规模约45亿元，较2025年增长50%以上。",
+        "why": "以立法保障新兴产业，体现“法治是最好的营商环境”，是经济与法治交叉考点。",
+        "angles": [
+          "立法先行，为低空经济发展提供法治保障",
+          "划定多元应用赛道，促进场景市场化、规模化",
+          "金融、保险、人才配套协同，构建产业生态"
+        ],
+        "linking": "关联金句“这是沈阳市低空经济领域第一部基础性、综合性的地方性法规”及案例“本钢稀土车轮钢全产业链攻关”。",
+        "use_cases": "申论新兴产业、法治政府、营商环境；面试“如何看待地方立法促进产业发展”。",
+        "domain": "economy",
+        "special": [
+          "现代化产业体系",
+          "营商环境"
+        ],
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "title": "标准强省：高标准支撑高质量发展",
+        "keywords": [
+          "标准化",
+          "地方标准",
+          "国际标准",
+          "2211产业体系"
+        ],
+        "what": "2026年全省新增国家标准470项、制修订地方标准201项，新获批国际标准12项；《血液乳糜程度判定技术要求》实施后，省血液中心乳糜血初筛淘汰率由6.4%降至3.9%。",
+        "why": "标准是治理现代化的基础性制度，辽宁标准化工作数据翔实、案例丰富，适合质量强省类题目。",
+        "angles": [
+          "标准筑基，赋能现代化产业体系拔节生长",
+          "从地方标准到国际规则，提升话语权",
+          "标准可感，民生福祉落到细微处"
+        ],
+        "linking": "关联金句“标准是经济活动和社会发展的技术支撑，是国家治理体系和治理能力现代化的基础性制度”及案例“省血液中心乳糜血判定标准”。",
+        "use_cases": "申论质量强省、产业升级、民生保障；面试“如何理解标准在高质量发展中的作用”。",
+        "domain": "economy",
+        "special": [
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "群众利益无小事，属地政府和有关部门要切实扛起责任，坚持实事求是、依法办事，用耐心细致的工作和实打实的进展成效，赢得群众的理解和信任。",
+        "usage": "基层治理、信访工作、群众工作",
+        "how": "面试谈信访或群众诉求时引用，强调责任与实效。",
+        "source": "省委书记许昆林在大连市信访局接访时的讲话",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "要树立和践行正确政绩观，落实新官要理旧账要求，主动破解历史遗留的“老大难”问题，分类施策，打通堵点难点，尽最大努力给群众一个满意的结果。",
+        "usage": "干部作风、政绩观、历史遗留问题",
+        "how": "申论或面试谈担当作为、化解积案时作分论点。",
+        "source": "省委书记许昆林在鞍山市信访局接访时的讲话",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "通过电商平台直接承接海外批量订单，正成为‘辽宁制造’出海的重要方式。",
+        "usage": "对外开放、外贸新业态、辽宁制造",
+        "how": "经济类题目开头或结尾，引出跨境电商话题。",
+        "source": "沈阳海关所属浑南海关关长郑维璞",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "森林和草原是重要的自然生态系统，对维护区域生态安全具有基础性、战略性作用。",
+        "usage": "生态文明、林草保护、生态安全",
+        "how": "生态类大作文开头，点明林草的战略地位。",
+        "source": "辽宁日报《联防联治筑牢生态安全屏障》",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "text": "标准是经济活动和社会发展的技术支撑，是国家治理体系和治理能力现代化的基础性制度。",
+        "usage": "质量强省、标准化、治理现代化",
+        "how": "申论谈标准或质量时作理论支撑句。",
+        "source": "辽宁日报《标准筑基 产业向新》",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "text": "服务贵在精准。为民服务，不是做给别人看的，让群众得到实惠才是根本。",
+        "usage": "为民服务、作风建设、基层治理",
+        "how": "面试谈服务群众时引用，强调精准与实效。",
+        "source": "辽宁日报《端上菜，也得让人爱动筷》",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "text": "机制托着善举，一个人的微光才变成一群人的灯火。",
+        "usage": "志愿服务、基层治理、精神文明建设",
+        "how": "面试谈榜样带动或志愿服务时作升华句。",
+        "source": "辽宁日报《何以“胡云平”？》",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "text": "把根深深扎到土里，把农产品种好养好，把生产加工的品质关把控好，至于市场的事，就按市场规律办。",
+        "usage": "乡村振兴、农产品加工、产业发展",
+        "how": "申论谈乡村产业时作分论点或结尾。",
+        "source": "辽宁日报《冬季农忙 忙出差异特色》",
+        "source_ids": [
+          "S45"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "阜新化石戈镇：梯田修复的钱，是地自己“赚”的",
+        "one_line": "水土保持碳汇交易收益反哺梯田修复，实现生态保护与农业增收良性循环。",
+        "details": "2025年12月30日，化石戈镇政府与辽宁排山楼黄金矿业有限责任公司签订水土保持碳汇交易协议，交易金额54.67万元，为辽宁省首单水土保持碳汇交易；用碳汇收益实施水平梯田修复项目，修复花费26万元；项目全面见效后每年可增加保土量0.3万吨、蓄水量3.03万立方米、直接经济收益3.25万元。",
+        "lesson": "生态产品价值实现需要找到可交易的载体；碳汇收益为水土保持工程管护开辟了新资金渠道，形成“治理—固碳—交易—反哺”闭环。",
+        "usage": "生态文明、生态产品价值实现、乡村振兴、水土保持",
+        "source_ids": [
+          "S47"
+        ]
+      },
+      {
+        "title": "北镇市：“多问一句话”，群众少跑腿",
+        "one_line": "政务服务从“被动应答”转向“主动提醒”，靠前服务让企业一天办完许可证。",
+        "details": "北镇市政务服务中心工作人员在办理营业执照经营范围变更时，主动发现企业涉及食品经营，协助其注销食品经营备案并办理食品经营许可证，次日即领证；推行“立等可取”服务，高频事项2小时内办结；截至今年10月底，累计办理“立等可取”业务10.2万余件，平均政务服务时限压缩至2.51个工作日，压缩比例达74%。",
+        "lesson": "优化营商环境要从“企业找政策”转向“政策找企业”；主动提醒、帮办代办，把服务做到企业需求之前。",
+        "usage": "营商环境、政务服务、作风建设、基层治理",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "title": "本钢：稀土微合金化让车轮钢疲劳寿命翻倍",
+        "one_line": "全产业链联合攻关，稀土车轮钢疲劳寿命从85万次提升至200万次以上。",
+        "details": "本钢与东北大学、兴民智通、北汽福田联合攻关，发布高强高疲劳稀土车轮钢BG650RE；材料强度稳定达到650MPa强度等级；在310MPa应力条件下，疲劳寿命由传统车轮钢的85万次提升至200万次以上，远超行业平均水平；形成“稀土微合金化+控轧控冷”协同技术体系。",
+        "lesson": "关键核心技术攻关要打通“材料研发—零部件制造—整车应用”全链条；产学研用协同是传统产业高端化的有效路径。",
+        "usage": "科技创新、产业升级、现代化产业体系、辽宁制造",
+        "source_ids": [
+          "S50"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "省委经济工作会议精神传达学习",
+        "content": "12月28日，省委办公厅、省委组织部、省委统战部分别召开会议，传达学习中央经济工作会议及省委经济工作会议精神，研究贯彻落实举措。",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "title": "《辽宁省“十五五”林业草原发展规划》",
+        "content": "近日印发，提出到2030年全省森林覆盖率达到35.7%，林草产业总产值达到800亿元，草原有害生物成灾率控制在8%以内；科尔沁沙地歼灭战完成综合治理任务1228万亩。",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "title": "《沈阳市低空经济促进条例》",
+        "content": "将于2027年1月1日起施行，是沈阳市低空经济领域第一部基础性、综合性地方性法规；目前全市低空企业已达200余家、产业规模约45亿元。",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "title": "大连国际商事法庭成立",
+        "content": "12月25日，辽宁首家国际商事法庭——大连国际商事法庭在大连市中级人民法院启动运行；自2027年1月1日起管辖大连、鞍山、丹东、营口、辽阳、盘锦（含辽河油田）辖区内相关涉外商事案件。",
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "省委经济工作会议强调要持续打基础补短板、防风险守底线。请结合辽宁实际，谈谈你对“筑牢经济发展根基”的理解。",
+      "framework": [
+        "破题：根基稳方能行稳致远，打基础补短板是辽宁振兴的必答题。",
+        "分析：基础设施“六张网”建设是硬支撑；城市更新兼顾民生与投资；安全生产三项整治推动事前预防。",
+        "落实：把安全责任压实到每个环节，把风险预判在前；突出抓好信访工作，实质性解决问题。",
+        "升华：统筹发展和安全，以底线思维筑牢发展之基，将蓝图转化为高质量发展实景。"
+      ],
+      "opening": "各位考官，根深则叶茂，本固则枝荣。省委经济工作会议提出筑牢经济发展根基，我认为关键在统筹兼顾：既要补上基础设施和城市更新的短板，也要守住安全生产和信访稳定的底线。",
+      "material": "可引用金句“群众利益无小事，属地政府和有关部门要切实扛起责任”和案例“阜新化石戈镇水土保持碳汇交易”，说明生态治理也能反哺发展、夯实根基。"
+    },
+    "selected": [
+      {
+        "title": "小剧场联盟：旅游加“戏”更有戏",
+        "content": "省内小剧场、艺术团体、演出机构携手成立辽宁小剧场联盟，联动景区、商圈打造演艺新空间；沈阳《幡灵迷境》等头部剧目复看率达到五成，大连《老酒馆》常态化演出收获稳定口碑。",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "title": "锦州：早晚来锦州，消费新高地",
+        "content": "石桥子早市横跨4个街区、长达1.2公里，摊位超1200家，日均人流量超3万人次；今年前11个月，锦州市限额以上单位消费品零售额达到192.8亿元。",
+        "source_ids": [
+          "S44"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "部署军队出席党的二十一大代表选举工作",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349094.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "深入践行以人民为中心的发展思想 全力化解信访突出问题 切实解决好群众急难愁盼",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349097.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "全生命周期服务经营主体 在发展中保障和改善民生",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349098.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "统筹兼顾筑牢发展之“基”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349095.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "省委常委所在部门传达学习省委经济工作会议精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349099.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "石化产业迈向高端",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349100.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "前11个月辽宁跨境电商出口额增长43.3%",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349101.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S8",
+      "title": "联防联治筑牢生态安全屏障",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349104.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S9",
+      "title": "省人大常委会召开常委会工作报告征求意见建议座谈会",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349105.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S10",
+      "title": "端上菜，也得让人爱动筷",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349106.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S11",
+      "title": "我省发布节日市场价格秩序提醒告诫函",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349107.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S12",
+      "title": "室内冰场走热 市民乐享冰趣",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349108.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S13",
+      "title": "陆地高度和海洋水深不再各算各的",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349109.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S14",
+      "title": "园区牵线 企业牵手",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349111.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S15",
+      "title": "旅游加“戏”更有戏",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349115.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S16",
+      "title": "面对“隐性加班”要有“显性规则”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349114.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S17",
+      "title": "岂能一刀切",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349116.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S18",
+      "title": "“听写热”照见年轻人的汉字情结",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349117.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S19",
+      "title": "日本裹挟企业服务军工行不通",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349118.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S20",
+      "title": "何以“胡云平”？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349119.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S21",
+      "title": "配全了，不等于安全了",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349120.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S22",
+      "title": "中办印发《国家哲学社会科学发展“十五五”规划》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349122.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S23",
+      "title": "国办印发《全民科学素质行动规划纲要实施方案》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349123.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S24",
+      "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349124.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S25",
+      "title": "京沪高铁首次开行一站直达列车",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349125.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S26",
+      "title": "进一步推进义务教育薄弱环节改善与能力提升",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349126.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S27",
+      "title": "解读2027年关税调整方案",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349127.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S28",
+      "title": "NEWS微新闻",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349128.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S29",
+      "title": "“一带一路”国际青少年冰雪运动交流大会举行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349129.html",
+      "page": "04",
+      "page_name": "国内新闻"
+    },
+    {
+      "id": "S30",
+      "title": "坚持和加强党的全面领导",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349131.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S31",
+      "title": "以文化赋能和美乡村建设",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349132.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S32",
+      "title": "始终坚持不忘初心、牢记使命",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349133.html",
+      "page": "05",
+      "page_name": "理论"
+    },
+    {
+      "id": "S33",
+      "title": "标准筑基 产业向新",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349134.html",
+      "page": "06",
+      "page_name": "市场监管"
+    },
+    {
+      "id": "S34",
+      "title": "特朗普宣称对古巴军事打击“完全成功”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349136.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S35",
+      "title": "中国外交部发言人就美国对古巴发动打击答记者问",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349137.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S36",
+      "title": "俄外交部严厉谴责美国对古巴军事打击",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349138.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S37",
+      "title": "墨西哥重申反对任何对古巴的军事干预",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349139.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S38",
+      "title": "马克龙批评美国对古巴军事行动违反国际法",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349140.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S39",
+      "title": "美国再度在拉美动武意欲何为？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349141.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S40",
+      "title": "加拿大呼吁就古巴局势达成外交解决方案",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349142.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S41",
+      "title": "欧洲“去俄气”，美国全面“接棒”？",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349143.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S42",
+      "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349144.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S43",
+      "title": "遗失声明",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349135.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S44",
+      "title": "好玩好逛好体验",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349145.html",
+      "page": "08",
+      "page_name": "地方新闻·锦州"
+    },
+    {
+      "id": "S45",
+      "title": "冬季农忙 忙出差异特色",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349146.html",
+      "page": "09",
+      "page_name": "地方新闻·铁岭"
+    },
+    {
+      "id": "S46",
+      "title": "我省首家国际商事法庭在大连成立",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349148.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S47",
+      "title": "修复梯田的钱，是地自己“赚”的",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349149.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S48",
+      "title": "沈阳首次立法促进低空经济发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349150.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S49",
+      "title": "冰上演练守好安全防线",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349151.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S50",
+      "title": "本钢发布高强高疲劳稀土车轮钢",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349152.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S51",
+      "title": "多问一句话 群众少跑腿",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349153.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S52",
+      "title": "中国农业银行股份有限公司大连市分行与中国长城资产管理股份有限公司大连市分公司债权转让通知暨债务催收联合公告",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349147.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S53",
+      "title": "提质 出圈 温暖",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/29/content_349155.html",
+      "page": "12",
+      "page_name": "地方新闻·葫芦岛"
+    }
+  ]
+}
