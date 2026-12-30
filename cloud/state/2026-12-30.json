@@ -1,0 +1,713 @@
+{
+  "date": "2026-12-30",
+  "payload": {
+    "main_line": "辽宁高质量发展论坛聚焦新质生产力，公安优化营商环境，冰雪文旅、节水金融、韧性城市多领域并进。",
+    "memory_hook": "论坛谋新质 → 公安护营商 → 冰雪引客来 → 节水贷落地 → 韧性补里子",
+    "tags": [
+      "辽宁振兴",
+      "新质生产力",
+      "营商环境",
+      "文体旅商",
+      "生态文明"
+    ],
+    "topics": [
+      {
+        "title": "高质量发展论坛：因地制宜发展新质生产力",
+        "keywords": [
+          "新质生产力",
+          "辽宁高质量发展论坛",
+          "科技创新与产业创新融合"
+        ],
+        "what": "12月29日，辽宁高质量发展论坛第1次会议在辽宁大学举行，主题为因地制宜发展新质生产力，26位省内外知名专家学者参会，省委书记许昆林、省长王新伟出席。",
+        "why": "这是辽宁落实中央经济工作会议精神、推动全面振兴的关键抓手，论坛成果将转化为政策举措，是理解辽宁产业转型方向的重要窗口。",
+        "angles": [
+          "因地制宜不是照搬照抄，要立足辽宁科教资源、产业根基、区位条件",
+          "科技创新和产业创新深度融合是必答题，不是可选项",
+          "传统产业不是落后产能，通过智改数转同样能形成新质生产力"
+        ],
+        "linking": "金句1、金句2；案例1（盘锦精细化工中试平台）",
+        "use_cases": "申论大作文（产业升级、新质生产力）、面试综合分析题",
+        "domain": "economy",
+        "special": [
+          "全面振兴",
+          "现代化产业体系"
+        ],
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "公安护企：为企业成长铺路，为群众办事减负",
+        "keywords": [
+          "营商环境",
+          "企业安静期",
+          "法治护航"
+        ],
+        "what": "12月29日，省政府新闻办召开新闻发布会，省公安厅介绍优化营商环境阶段性成效：全省刑事、治安警情同比分别下降18.08%和17.34%，侦破涉企案件多起，设立企业安静期，检查频次减少2.3万余次。",
+        "why": "营商环境是辽宁振兴的生命线，公安以法治手段护企安商，体现了从管理型向服务型转变，是法治化营商环境的生动样本。",
+        "angles": [
+          "安全稳定的社会环境是营商环境的基本前提",
+          "规范涉企检查，做到无事不扰、有求必应",
+          "打击犯罪与预防风险并重，让企业安心经营"
+        ],
+        "linking": "金句3；案例2（大连秦伟机械重工项目服务）",
+        "use_cases": "申论（营商环境、法治政府）、面试（服务型政府、执法理念）",
+        "domain": "politics",
+        "special": [
+          "营商环境"
+        ],
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "title": "冰雪文旅：辽宁携四暖四热圈粉中原",
+        "keywords": [
+          "冰雪季",
+          "四暖四热",
+          "文旅体商融合"
+        ],
+        "what": "12月29日，2026—2027冰雪季辽宁文旅媒体见面会在河南郑州举行，省文化和旅游厅以暖冰热雪为主题，推出四暖四热文旅产品，围绕1+14+100+N活动体系，联动14个市推出百余项惠民措施。",
+        "why": "冰雪经济是辽宁冬季消费的重要增长点，文旅体商融合是扩大内需、展示辽宁形象的有效路径，体现从卖资源向卖体验转变。",
+        "angles": [
+          "冰天雪地也是金山银山，关键在创意和服务",
+          "宠客听劝的服务理念是文旅竞争力的软实力",
+          "一票联动、全域覆盖，形成省市协同的冬季文旅矩阵"
+        ],
+        "linking": "金句4；案例3（营口大米品牌化）",
+        "use_cases": "申论（文旅融合、扩大消费）、面试（城市推介、服务意识）",
+        "domain": "culture",
+        "special": [
+          "文体旅商"
+        ],
+        "source_ids": [
+          "S14",
+          "S13",
+          "S53"
+        ]
+      },
+      {
+        "title": "节水贷贴息：全国首个省级独立节水金融政策",
+        "keywords": [
+          "节水贷",
+          "贴息",
+          "水资源节约集约利用"
+        ],
+        "what": "省水利厅、省财政厅、人民银行辽宁省分行联合印发通知，自2027年1月1日起实施节水贷贴息政策，贴息比例为年化1个百分点，单个项目年最高贴息不超30万元，单个企业政策期内累计不超100万元，为全国首个省级层面独立的节水贷贴息专项支持政策。",
+        "why": "辽宁是严重缺水省份，以财政资金撬动社会资本投向节水领域，是绿色金融和生态文明建设的创新实践，体现精准施策。",
+        "angles": [
+          "财政资金四两拨千斤，引导社会资本投向节水重点领域",
+          "降低节水企业成本，激发经营主体内生动力",
+          "节水就是减排，节水就是增效，节水就是保护"
+        ],
+        "linking": "金句5",
+        "use_cases": "申论（生态文明、绿色金融）、面试（政策创新、水资源保护）",
+        "domain": "ecology",
+        "special": [
+          "生态文明"
+        ],
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "title": "韧性城市：既要面子，更要里子",
+        "keywords": [
+          "韧性城市",
+          "城市更新",
+          "事前预防"
+        ],
+        "what": "大连入选央视《城市风华录》韧性城市实践案例，庄河市76公顷生态科技文化区依托生态草沟、下凹绿地、中心湖体自然收集消纳雨水，节省近亿元工程投入；省第十四次党代会提出建设创新、宜居、美丽、韧性、文明、智慧的现代化人民城市。",
+        "why": "老工业基地城市基础设施历史欠账多，韧性城市建设是统筹发展和安全、推动城市内涵式发展的重要命题，关乎群众生命财产安全。",
+        "angles": [
+          "城市有韧性，功夫在里子，不能地面光鲜、地下欠账",
+          "从灾后抢险转向事前预防，多做打基础、利长远的潜绩",
+          "统筹地上地下、当前长远、建设管护，推动城市内涵式发展"
+        ],
+        "linking": "金句6；案例2（沈阳地铁防涝改造）",
+        "use_cases": "申论（城市治理、公共安全）、面试（城市规划、应急管理）",
+        "domain": "society",
+        "special": [
+          "基层治理与民生"
+        ],
+        "source_ids": [
+          "S16",
+          "S54"
+        ]
+      }
+    ],
+    "quotes": [
+      {
+        "text": "推进产业转型升级是辽宁必须要闯的关，建设现代化产业体系是辽宁必须要答的题。",
+        "usage": "产业升级、现代化产业体系、担当作为",
+        "how": "做标题或分论点，点明闯关答题的责任感",
+        "source": "辽宁日报报道组《开出了“好方子” 提供了“金点子”》",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "没有夕阳产业，只有夕阳技术。",
+        "usage": "传统产业转型、新质生产力、科技创新",
+        "how": "用于论证传统产业不是落后产能，关键在技术升级",
+        "source": "辽宁大学校长余淼杰（据辽宁日报报道）",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "让每一份权益，都有法治撑腰。",
+        "usage": "营商环境、法治政府、企业权益保护",
+        "how": "用于法治化营商环境论述，可接公安护企案例",
+        "source": "辽宁日报《为企业成长铺路 为群众办事减负》",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "宠客听劝的周到服务。",
+        "usage": "文旅服务、营商环境、服务型政府",
+        "how": "用于强调服务意识，可接冰雪文旅案例",
+        "source": "辽宁日报《辽宁携“四暖四热”圈粉中原》",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "发挥财政资金的引导撬动作用，引导社会资本精准投向节水重点领域和关键环节。",
+        "usage": "绿色金融、生态文明、财政政策",
+        "how": "用于论述财政资金杠杆作用，可接节水贷政策",
+        "source": "省水利厅相关负责人（据辽宁日报报道）",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "城市有韧性，功夫在“里子”。",
+        "usage": "城市治理、韧性城市、公共安全",
+        "how": "用于强调城市建设的里子工程，可接大连庄河案例",
+        "source": "辽宁日报评论《城市有韧性更要有“内涵”》",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "多做打基础、利长远的“潜绩”，不搞华而不实的“面子工程”。",
+        "usage": "政绩观、城市治理、干部作风",
+        "how": "用于论述正确政绩观，可接韧性城市、防涝改造案例",
+        "source": "辽宁日报评论《城市有韧性更要有“内涵”》",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "车间是最好的科研考场，市场是最好的阅卷人。",
+        "usage": "科技创新、产学研融合、成果转化",
+        "how": "用于论述科研要面向产业需求，可接锦州博士入企案例",
+        "source": "辽宁石化职业技术学院副院长杨连成（据辽宁日报报道）",
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "title": "盘锦精细化工中试平台：打通成果转化最后一公里",
+        "one_line": "依托概念验证中心和中试项目放大，推动催化剂、电子化学品等领域成果就地熟化、就地转化。",
+        "details": "盘锦精细化工中试平台入选首批国家级制造业中试平台；依托辽宁稠油开采等4家概念验证中心，推进17个中试项目放大；贯通创新链、延伸产业链、提升价值链，把更多原料留在盘锦加工、更多产品留在盘锦制造、更多价值留在盘锦创造。",
+        "lesson": "中试是科技成果从实验室走向生产线的关键环节，政府搭建平台、企业主导转化，能有效破解科研与产业两张皮。",
+        "usage": "科技创新、成果转化、产业升级、新质生产力",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "title": "大连秦伟机械重工：8个月实现当年开工、当年建设、当年试生产",
+        "one_line": "16个部门清单管理、闭环销号，16次专题推进会，把办公地点搬到项目现场，4个月满足开工条件。",
+        "details": "项目总投资3.9亿元，是旅顺经济技术开发区高技术船舶制造产业园首个入驻项目；当地16个部门实行清单管理、闭环销号，组织16次专题推进会；自然资源局1天办结建设用地规划许可证、建设工程规划许可证；住建局当日完成发包备案、消防审查备案、施工许可；生态环境局15天内组织两次专家评审；项目仅用8个月实现当年开工、当年建设、当年试生产，订单排到2031年。",
+        "lesson": "营商环境好不好，企业说了算；全周期服务、清单化管理、闭环销号，能把审批周期压缩到极致，换来企业信任和投资信心。",
+        "usage": "营商环境、项目建设、政务服务、招商引资",
+        "source_ids": [
+          "S49"
+        ]
+      },
+      {
+        "title": "营口大米：一粒米串起一条链",
+        "one_line": "从卖原料到卖品牌，从凭眼瞅到数据说了算，从超高产品种到优质优价，水源镇大米产业实现集群跃升。",
+        "details": "营口大石桥市水源镇地处北纬40°黄金水稻种植带，1958年水源大米成为我国第一粒出口大米；营口大米2009年获批国家地理标志证明商标，2010年认定为中国驰名商标，2024年入选全国名特优新农产品名录；渤海米业数字化大屏实现从原粮入库到包装出货全程数智化，制定国内首个胚芽米企业标准；天域稻业以多基因聚合技术培育稻源香久新品种，获国际米食味品鉴大会金奖；绿源米业注册前沟村商标，在抖音开设企业店铺；水源镇培育渤海米业、天域稻业、绿源米业等龙头企业，形成清理、碾磨、色选、包装、仓储一体化能力。",
+        "lesson": "农业现代化要品种、品质、品牌一起抓，用智改数转提升加工精度，用品牌建设提升附加值，用全产业链思维把资源优势转化为产业优势。",
+        "usage": "乡村振兴、农业现代化、品牌建设、产业融合",
+        "source_ids": [
+          "S47"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "title": "辽宁高质量发展论坛第1次会议",
+        "content": "12月29日在辽宁大学举行，主题为因地制宜发展新质生产力，26位省内外知名专家学者参会，省委书记许昆林、省长王新伟出席。",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "title": "节水贷贴息政策",
+        "content": "省水利厅、省财政厅、人民银行辽宁省分行联合印发通知，自2027年1月1日起实施，贴息比例为年化1个百分点，单个项目年最高贴息不超30万元，单个企业政策期内累计不超100万元，为全国首个省级层面独立的节水贷贴息专项支持政策。",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "title": "2027年两新政策",
+        "content": "国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，2027年消费品以旧换新支持3个类别：乘用车新能源替代、家庭安全节能适老更新改造及家庭清洁机器人购置、北方地区清洁取暖煤改气壁挂炉换新。截至2026年11月底，以旧换新补贴累计惠及约7.8亿人次，带动相关商品销售额约6.1万亿元。",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+        "content": "《中国共产党第二十届中央委员会第五次全体会议公报》《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》等文件的10种外文版和7种民族文版已出版发行。",
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ],
+    "interview": {
+      "question": "辽宁高质量发展论坛提出因地制宜发展新质生产力。请结合辽宁实际，谈谈你对因地制宜的理解。",
+      "framework": [
+        "破题：因地制宜是方法论，核心是从实际出发，不能照搬照抄",
+        "分析优势：辽宁科教资源集聚、产业根基雄厚、区位条件突出，制造业体系完整是稀缺能力",
+        "分析路径：科技创新与产业创新深度融合，传统产业智改数转，新兴产业和未来产业前瞻布局",
+        "落实举措：高能级平台引领、中试体系建设、优化营商环境、强化要素保障",
+        "升华：把振兴发展的成色做得更好、后劲更足、更可持续"
+      ],
+      "opening": "各位考官，因地制宜四个字，关键在因地，落脚在制宜。对辽宁来说，就是要立足科教资源、产业根基、区位条件，走出一条符合自身实际的新质生产力发展之路。",
+      "material": "金句1、金句2；案例1（盘锦精细化工中试平台）"
+    },
+    "selected": [
+      {
+        "title": "锦州：让科教富矿炼出更多产业真金",
+        "content": "锦州拥有9所驻锦高校、72家省级科技创新平台、127家市级科技创新平台；245名博士下沉服务360家次科技企业，破解生产研发难题500余项，联合申报专利141项；锦州士成新材料公司承担的省揭榜挂帅专项通过验收，6N超高纯合成石英砂、直径2100毫米超大尺寸石英坯片填补国内空白，新增销售收入7119万元。",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "title": "朝阳县：风光变成电，锆钛聚成链",
+        "content": "朝阳县清洁能源总装机容量达4665兆瓦，稳居全省前列，十五五末清洁能源产值力争突破100亿元；海绵锆产量占国内总产量35%以上，工业级海绵锆占55%以上，有色金属年产值目标突破100亿元。",
+        "source_ids": [
+          "S58"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "中央军委表彰全军军事训练先进单位和先进个人",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349271.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S2",
+      "title": "把握发展趋势 用好基础优势 因地制宜发展壮大新质生产力",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349274.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S3",
+      "title": "2027辽宁省新年音乐会在沈阳举行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349275.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S4",
+      "title": "开出了“好方子” 提供了“金点子”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349273.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S5",
+      "title": "“各扫门前雪”新解",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349276.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S6",
+      "title": "苇海流金",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349277.html",
+      "page": "01",
+      "page_name": "头版"
+    },
+    {
+      "id": "S7",
+      "title": "为企业成长铺路 为群众办事减负",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349280.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S8",
+      "title": "省委统战部向党外人士通报省委经济工作会议精神",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349281.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S9",
+      "title": "2027“东北超”赞助额已逾8000万元",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349282.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S10",
+      "title": "助力新产业新业态加速发展",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349283.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S11",
+      "title": "20个农产品上榜名特优新",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349284.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S12",
+      "title": "元旦假期我省以晴冷为主",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349285.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S13",
+      "title": "巨型雪人“上岗”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349286.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S14",
+      "title": "辽宁携“四暖四热”圈粉中原",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349287.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S15",
+      "title": "“节水贷”来了，单个项目每年最高享30万元贴息",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349289.html",
+      "page": "02",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S16",
+      "title": "城市有韧性更要有“内涵”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349338.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S17",
+      "title": "“伪史论”是流量生意不是学术",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349337.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S18",
+      "title": "望球兴叹",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349339.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S19",
+      "title": "举报人信息也会泄露谁还敢站出来",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349340.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S20",
+      "title": "毁书喂AI，与文明为敌必遭唾弃",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349341.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S21",
+      "title": "甲醛治理不能靠制造焦虑",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349342.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S22",
+      "title": "少点花架子，多点真需求",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349343.html",
+      "page": "03",
+      "page_name": "观天下"
+    },
+    {
+      "id": "S23",
+      "title": "引领创新 为世界经济开辟更广阔发展空间",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349299.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S24",
+      "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349300.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S25",
+      "title": "中国“人造太阳”核心测试装置取得新突破",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349301.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S26",
+      "title": "粤港澳大湾区诞生我国第五个7亿吨级港口",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349302.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S27",
+      "title": "国家发展改革委有关负责人就2027年“两新”政策答记者问",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349304.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S28",
+      "title": "新闻记者证作废声明",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349305.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S29",
+      "title": "中国长城资产管理股份有限公司辽宁省分公司债权转让通知",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349298.html",
+      "page": "04",
+      "page_name": "要闻"
+    },
+    {
+      "id": "S30",
+      "title": "《花妖》杭州首演,一舞跳出满场桂花香",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349306.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S31",
+      "title": "“沈阳相声大会”跨年演出启幕",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349307.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S32",
+      "title": "抗美援朝英雄集体事迹展接待观众近300万人次",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349308.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S33",
+      "title": "郎世宁《松石羚羊图》亮相沈阳故宫",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349309.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S34",
+      "title": "《牛河梁》：5000年前红山人就很讲究",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349310.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S35",
+      "title": "上万件红色展品在沈阳年轮艺术品博物馆展出",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349311.html",
+      "page": "05",
+      "page_name": "文化新闻"
+    },
+    {
+      "id": "S36",
+      "title": "支持产业做强农企做优农户受益",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349312.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S37",
+      "title": "省公共安全治理创新研究生学术研讨会暨主题演讲比赛举行",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349313.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S38",
+      "title": "智慧商检助铁矿通关“零延时”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349314.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S39",
+      "title": "开展系列暖心服务活动",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349315.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S40",
+      "title": "开展专项行动保障特色农业生产",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349316.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S41",
+      "title": "走进锦州湾机场开展法律服务",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349317.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S42",
+      "title": "“满格电”护航设施农业稳产增收",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349318.html",
+      "page": "06",
+      "page_name": "综合"
+    },
+    {
+      "id": "S43",
+      "title": "美国对古巴动武难达政治目标",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349319.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S44",
+      "title": "美军32分钟结束军事行动",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349320.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S45",
+      "title": "高市早苗遭舆论批评",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349321.html",
+      "page": "07",
+      "page_name": "国际新闻"
+    },
+    {
+      "id": "S46",
+      "title": "让科教“富矿”炼出更多产业“真金”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349323.html",
+      "page": "08",
+      "page_name": "地方新闻·锦州"
+    },
+    {
+      "id": "S47",
+      "title": "一粒米串起一条链",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349325.html",
+      "page": "09",
+      "page_name": "地方新闻·营口"
+    },
+    {
+      "id": "S48",
+      "title": "一条河滋养一座城",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349324.html",
+      "page": "09",
+      "page_name": "地方新闻·营口"
+    },
+    {
+      "id": "S49",
+      "title": "“我们要做好南北产业的桥梁纽带”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349326.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S50",
+      "title": "地下270米挖通电站“心脏”",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349327.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S51",
+      "title": "大连集装箱码头通过AI原生能力第三级评估",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349328.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S52",
+      "title": "边关古镇里体验冬日慢生活",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349329.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S53",
+      "title": "省第三届海洋冰雪季下月在锦州启幕",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349330.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S54",
+      "title": "沈阳抬高地铁出入口站棚防积水倒灌",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349331.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S55",
+      "title": "朝阳市工匠学院正式揭牌",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349332.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S56",
+      "title": "挑年货 迎新年",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349333.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S57",
+      "title": "溶出度提至80% 盘锦水飞蓟素站稳国际市场",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349334.html",
+      "page": "10",
+      "page_name": "各地"
+    },
+    {
+      "id": "S58",
+      "title": "风光变成电  锆钛聚成链",
+      "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/con/202612/30/content_349336.html",
+      "page": "12",
+      "page_name": "地方新闻·朝阳"
+    }
+  ]
+}
